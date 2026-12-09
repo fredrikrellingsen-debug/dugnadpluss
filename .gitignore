@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Environment & Secrets (radioactive)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*service-account*.json
+
+# Local runtime data & Antigravity state
+.antigravity-state/
+data/runtime-store.json
+*.log
+qa-report*
+.agents/
+.bolt/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts

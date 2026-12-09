@@ -1,0 +1,85 @@
+# DugnadPluss
+
+> Norsk digital dugnadsplattform for idrettslag, skoleklasser, korps og foreninger. Gir mer for pengene med større pakninger og lavere utsalgspris, egne salgssider for hvert barn og full oversikt i innlogget portal.
+
+- Merkenavn: DugnadPluss
+- Nettsted: https://dugnadpluss.no
+- Kontakt (foreløpig driftsadresse): hei@dugnadpluss.no
+- Målgruppe: Norske idrettslag, skoleklasser, russ, korps og frivillige lag
+
+## Hvorfor DugnadPluss?
+- **Mer for pengene til støttespillere:** Større pakninger og lavere utsalgspris enn tradisjonelle dugnadsaktører.
+- **Høy fortjeneste til laget:** Klar oversikt over utsalgspris, innkjøpspris og netto fortjeneste per enhet.
+- **Unike barnesider:** Hvert barn/deltaker får sin egen personlige og delbare salgsside (`/selger/[slug]`).
+- **Digitalt + dør-til-dør:** Støttespillere kan bestille rett på nett via barnets lenke, og familien kan registrere manuelt dørsalg i portalen.
+- **Betaling:** 14 dagers betalingsfrist etter levering.
+
+## Produktsortiment (Egne produkter med priser og størrelser)
+1. **NordMyk Toalettpapir 3-lags** (`/produkter`)
+   - Kategori: Papir
+   - Pakkestørrelse: 40 ruller
+   - Utsalgspris: 390 kr | Innkjøpspris: 220 kr | Fortjeneste til laget: 170 kr
+   - Fordel: 8 ekstra ruller + lavere pris
+2. **NordMyk Familieballe XL** (`/produkter`)
+   - Kategori: Papir
+   - Pakkestørrelse: 56 ruller
+   - Utsalgspris: 450 kr | Innkjøpspris: 240 kr | Fortjeneste til laget: 210 kr
+   - Fordel: 8 ekstra ruller + 20 kr rimeligere
+3. **FjordTørk Kjøkkenrull Storsekken** (`/produkter`)
+   - Kategori: Papir
+   - Pakkestørrelse: 36 ruller
+   - Utsalgspris: 440 kr | Innkjøpspris: 260 kr | Fortjeneste til laget: 180 kr
+   - Fordel: 4 ekstra ruller + 30 kr rimeligere
+4. **FjordTørk Senterrull 10-pakk** (`/produkter`)
+   - Kategori: Papir
+   - Pakkestørrelse: 10 ruller
+   - Utsalgspris: 390 kr | Innkjøpspris: 220 kr | Fortjeneste til laget: 170 kr
+   - Fordel: 2 ekstra ruller + 30 kr rimeligere
+5. **Varde Bambussokker 5-pakk** (`/produkter`)
+   - Kategori: Sokker
+   - Pakkestørrelse: 5 par (str. 36–40 / 41–45)
+   - Utsalgspris: 140 kr | Innkjøpspris: 65 kr | Fortjeneste til laget: 75 kr
+   - Fordel: 5 par myk bambus til 140 kr
+6. **Glød Tennposer Storboks** (`/produkter`)
+   - Kategori: Hjem & Sikkerhet
+   - Pakkestørrelse: 250 tennposer
+   - Utsalgspris: 220 kr | Innkjøpspris: 95 kr | Fortjeneste til laget: 125 kr
+   - Fordel: 50 ekstra tennposer + 30 kr rimeligere
+7. **TryggHjem Brannteppe XL** (`/produkter`)
+   - Kategori: Hjem & Sikkerhet
+   - Pakkestørrelse: 1,5 × 1,5 m
+   - Utsalgspris: 220 kr | Innkjøpspris: 95 kr | Fortjeneste til laget: 125 kr
+   - Fordel: Større sikkerhetsflate + lavere pris
+8. **TryggTur Førstehjelpssett Pluss** (`/produkter`)
+   - Kategori: Hjem & Sikkerhet
+   - Pakkestørrelse: 24 deler
+   - Utsalgspris: 220 kr | Innkjøpspris: 95 kr | Fortjeneste til laget: 125 kr
+   - Fordel: 10 ekstra deler + lavere pris
+
+## Unike barnesider og offentlige lagsider
+- **Offentlig lagside (`/lag/[lagSlug]`):** Viser lagets innsamlingsmål, totalt opptjent hittil, fremdriftsbar og oversikt over alle deltakerne med direkte lenke til hver enkelt salgsside. Eksempel-lag: `/lag/nordstrand-g2013` (Nordstrand G2013 Fotball, mål 45 000 kr).
+- **Unik salgsside per barn (`/selger/[slug]`):** Hvert barn har en egen side med personlig hilsen, oversikt over eget bidrag hittil, lagets sparemål, enkel deleknapp for SMS/WhatsApp/sosiale medier og direkte bestillingsskjema som oppdaterer lagets og barnets resultater umiddelbart.
+  - Eksempelsider fra Nordstrand G2013 Fotball:
+    - `/selger/oliver-nordstrand-g2013`
+    - `/selger/maja-nordstrand-g2013`
+    - `/selger/emil-nordstrand-g2013`
+    - `/selger/sofie-nordstrand-g2013`
+    - `/selger/noah-nordstrand-g2013`
+    - `/selger/ella-nordstrand-g2013`
+
+## Innlogget oversiktsportal (`/min-side`)
+- **Tilgang for foreldre/deltakere og lagleder:** Innlogging med e-post og passord (inkluderer demo-hurtigvalg for testing).
+- **Oversikt over felles og eget bidrag:** Viser lagets totale fortjeneste, fremgang mot sparemål, eget bidrag i kroner, pakker og prosentandel av lagets total.
+- **Verktøy for deltaker/forelder:** Direkte lenke og kopier-knapp til barnets unike salgsside, liste over egne bestillinger og skjema for å registrere manuelle dør-til-dør-salg.
+- **Lagleder-panel:** Full oversikt over alle barnas bidrag, mulighet til å legge til nye barn/deltakere (som automatisk oppretter en ny unik `/selger/[slug]`-side) og oppdatere lagets sparemål.
+
+## Offentlige sider
+- `/` – Forside med verdiforslag, «Slik fungerer det», bestselgere, fortjenestekalkulator og lenker til eksempel-lag og barnesider
+- `/produkter` – Filtrerbar oversikt over hele produktsortimentet
+- `/kalkulator` – Interaktiv fortjenestekalkulator basert på antall barn, pakker per barn og produktvalg
+- `/slik-fungerer-det` – Steg-for-steg veiledning for digital og tradisjonell dugnad
+- `/kom-i-gang` – Bestillings- og oppstartsskjema for lagleder og foreldrekontakt
+- `/min-side` – Innlogget oversiktsportal for lagleder, foreldre og deltakere
+- `/personvern` – Personvernerklæring etter norsk rett og GDPR
+- `/sitemap.xml` – Dynamisk sidekart med offentlige sider, lag og alle aktive barnesider
+- `/robots.txt` – Søkerobotdirektiver (tillater offentlige sider, blokkerer `/api/`)
