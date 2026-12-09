@@ -33,16 +33,16 @@ const NEXT_STEPS = [
 export default function KomIGangPage() {
   return (
     <main id="hovedinnhold">
-      <section className="bg-[#FAF9F6] py-12 sm:py-16">
+      <section className="bg-[#F8FAFC] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-sm font-bold tracking-wide text-[#0F4C3A] uppercase">
+            <p className="text-sm font-bold tracking-wide text-[#1D4ED8] uppercase">
               Uforpliktende oppstart
             </p>
-            <h1 className="mt-2 font-[family-name:var(--font-plus-jakarta)] text-3xl font-extrabold tracking-tight text-[#111827] sm:text-4xl">
+            <h1 className="mt-2 font-[family-name:var(--font-plus-jakarta)] text-3xl font-extrabold tracking-tight text-[#0F172A] sm:text-4xl">
               Kom i gang med DugnadPluss
             </h1>
-            <p className="mt-3 text-base leading-relaxed text-[#374151] sm:text-lg">
+            <p className="mt-3 text-base leading-relaxed text-[#334155] sm:text-lg">
               Fyll ut skjemaet under for å sette i gang dugnad for laget, klassen eller
               foreningen. Vi tar oss av oppsettet slik at foreldre og barn kan starte
               salget med én gang.
@@ -55,8 +55,8 @@ export default function KomIGangPage() {
             </div>
 
             <aside className="space-y-6 lg:col-span-5">
-              <div className="rounded-3xl border border-[#D1DDD8] bg-[#F1F5F3] p-6 sm:p-7">
-                <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#111827]">
+              <div className="rounded-3xl border border-[#BFDBFE] bg-[#EFF6FF] p-6 sm:p-7">
+                <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#0F172A]">
                   Hva skjer etter at dere sender inn?
                 </h2>
                 <div className="mt-5 space-y-5">
@@ -64,12 +64,12 @@ export default function KomIGangPage() {
                     const Icon = item.icon;
                     return (
                       <div key={item.title} className="flex items-start gap-3">
-                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-[#0F4C3A] shadow-xs">
+                        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white text-[#1D4ED8] shadow-xs">
                           <Icon className="h-5 w-5" aria-hidden="true" />
                         </span>
                         <div>
-                          <h3 className="font-bold text-[#111827]">{item.title}</h3>
-                          <p className="mt-1 text-sm leading-relaxed text-[#374151]">
+                          <h3 className="font-bold text-[#0F172A]">{item.title}</h3>
+                          <p className="mt-1 text-sm leading-relaxed text-[#334155]">
                             {item.description}
                           </p>
                         </div>
@@ -79,37 +79,37 @@ export default function KomIGangPage() {
                 </div>
               </div>
 
-              <div className="rounded-3xl border border-[#E5E7EB] bg-white p-6 shadow-xs">
-                <div className="flex items-center gap-2 text-sm font-bold text-[#0F4C3A]">
+              <div className="rounded-3xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+                <div className="flex items-center gap-2 text-sm font-bold text-[#1D4ED8]">
                   <ShieldCheck className="h-5 w-5" aria-hidden="true" />
                   <span>Vil dere teste plattformen først?</span>
                 </div>
-                <p className="mt-2 text-sm leading-relaxed text-[#4B5563]">
+                <p className="mt-2 text-sm leading-relaxed text-[#475569]">
                   Se hvordan eksempel-laget Nordstrand G2013 bruker både barnas unike
                   salgssider og den innloggede portalen på Min side.
                 </p>
                 <div className="mt-4 flex flex-col gap-2.5 sm:flex-row lg:flex-col">
                   <Link
                     href="/min-side"
-                    className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#0F4C3A] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#0A382A]"
+                    className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF]"
                   >
                     <span>Test innlogget portal (Min side)</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                   <Link
                     href="/lag/nordstrand-g2013"
-                    className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[#E5E7EB] bg-[#FAF9F6] px-4 py-2.5 text-sm font-semibold text-[#111827] transition-colors hover:bg-[#F1F5F3]"
+                    className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#EFF6FF]"
                   >
                     Se eksempel-lag: Nordstrand G2013
                   </Link>
                 </div>
               </div>
 
-              <div className="rounded-2xl border border-[#E5E7EB] bg-white p-5 text-sm text-[#4B5563]">
-                <p className="font-semibold text-[#111827]">Spørsmål før oppstart?</p>
+              <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 text-sm text-[#475569]">
+                <p className="font-semibold text-[#0F172A]">Spørsmål før oppstart?</p>
                 <a
                   href="mailto:hei@dugnadpluss.no"
-                  className="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-[#0F4C3A] hover:underline"
+                  className="mt-2 inline-flex min-h-[44px] items-center gap-2 font-semibold text-[#1D4ED8] hover:underline"
                 >
                   <Mail className="h-4 w-4" aria-hidden="true" />
                   <span>hei@dugnadpluss.no</span>

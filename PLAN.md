@@ -48,14 +48,15 @@ Ingen merkevarer kopieres. Alle produkter leverer enten **større pakning**, **l
 
 ---
 
-## 5. Design-tokens (Skandinavisk tillit + høy WCAG AA-kontrast)
-- **Bakgrunn:** `#FAF9F6` (varm off-white) / `#FFFFFF` (kort) / `#F1F5F3` (myk salvie-seksjon)
-- **Primærfarge (Dyp Nordisk Skoggrønn):** `#0F4C3A` (hover `#0A382A`) — høy kontrast mot hvit (`> 9:1`)
-- **Aksentfarge (Varm Dugnadsgull / Rav):** `#D97706` (tekst på lys: `#92400E` / `#B45309` for WCAG AA)
-- **Tekst:** `#111827` (hovedtekst), `#374151` (sekundærtekst), `#4B5563` (dempet tekst)
-- **Rammer:** `#E5E7EB` / `#D1DDD8`
+## 5. Design-tokens (Frisk Dugnadsblå & Varm Oransje – WCAG AA)
+- **Bakgrunn:** `#F8FAFC` (frisk lys skiferhvit) / `#FFFFFF` (kort) / `#EFF6FF` (myk isblå seksjon)
+- **Primærfarge (Klar Dugnadsblå):** `#1D4ED8` (hover `#1E40AF`, mørk banner `#0F2942`) — høy kontrast mot hvit (`> 6,7:1`)
+- **Aksentfarge (Energisk Varm Oransje):** `#EA580C` (hover `#C2410C`, lys badge `#FFF7ED` med tekst `#9A3412` og kant `#FDBA74`)
+- **Fortjeneste-/suksessgrønn:** `#15803D` på `#F0FDF4` (for `+kr` og fremdrift)
+- **Tekst:** `#0F172A` (hovedtekst), `#334155` (sekundærtekst), `#475569` (dempet tekst)
+- **Rammer:** `#E2E8F0` / `#BFDBFE`
 - **Typografi:** `Plus Jakarta Sans` (overskrifter & UI) + `Inter` (brødtekst), lastet lokalt via `next/font/google` (ingen ekstern runtime-blokkering).
-- **Layout:** `max-w-7xl` (`1280px`) container på PC/TV, tydelig `focus-visible` ring (`2px solid #0F4C3A`), trykkflater `>= 44x44px` på mobil.
+- **Layout:** `max-w-7xl` (`1280px`) container på PC/TV, tydelig `focus-visible` ring (`2px solid #1D4ED8`), trykkflater `>= 44x44px` på mobil.
 
 ---
 

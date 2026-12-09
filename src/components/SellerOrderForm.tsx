@@ -142,42 +142,42 @@ export function SellerOrderForm({
     return (
       <section
         aria-live="polite"
-        className="rounded-2xl border border-[#0F4C3A]/25 bg-white p-6 shadow-sm sm:p-8"
+        className="rounded-2xl border border-[#BFDBFE] bg-white p-6 shadow-sm sm:p-8"
       >
         <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
-          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#0F4C3A] text-white">
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-[#1D4ED8] text-white">
             <CheckCircle2 className="h-7 w-7" aria-hidden="true" />
           </div>
           <div className="flex-1 space-y-4">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-wide text-[#0F4C3A]">
+              <p className="text-sm font-semibold uppercase tracking-wide text-[#1D4ED8]">
                 Bestilling bekreftet
               </p>
-              <h2 className="mt-1 text-2xl font-bold text-[#111827]">
+              <h2 className="mt-1 text-2xl font-bold text-[#0F172A]">
                 Tusen takk for støtten, {completedOrder.buyerName}!
               </h2>
-              <p className="mt-2 text-base text-[#374151]">
+              <p className="mt-2 text-base text-[#334155]">
                 Med denne bestillingen støttet du{' '}
-                <strong className="font-semibold text-[#111827]">
+                <strong className="font-semibold text-[#0F172A]">
                   {childName}
                 </strong>{' '}
                 og{' '}
-                <strong className="font-semibold text-[#111827]">
+                <strong className="font-semibold text-[#0F172A]">
                   {teamName}
                 </strong>{' '}
                 med hele{' '}
-                <strong className="font-bold text-[#0F4C3A]">
+                <strong className="font-bold text-[#15803D]">
                   {formatNok(completedOrder.totalProfit)}
                 </strong>{' '}
                 rett i lagkassa.
               </p>
             </div>
 
-            <div className="rounded-xl border border-[#E5E7EB] bg-[#FAF9F6] p-4">
-              <h3 className="text-sm font-semibold text-[#111827]">
+            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <h3 className="text-sm font-semibold text-[#0F172A]">
                 Oppsummering av bestillingen
               </h3>
-              <ul className="mt-2.5 space-y-1.5 text-sm text-[#374151]">
+              <ul className="mt-2.5 space-y-1.5 text-sm text-[#334155]">
                 {completedOrder.items.map((item) => (
                   <li
                     key={item.productId}
@@ -186,23 +186,23 @@ export function SellerOrderForm({
                     <span>
                       {item.quantity} × {item.productName ?? item.productId}
                     </span>
-                    <span className="font-medium text-[#111827]">
+                    <span className="font-medium text-[#0F172A]">
                       {formatNok(item.retailPrice * item.quantity)}
                     </span>
                   </li>
                 ))}
               </ul>
-              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-[#E5E7EB] pt-3 text-sm">
-                <span className="font-semibold text-[#111827]">
+              <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-[#E2E8F0] pt-3 text-sm">
+                <span className="font-semibold text-[#0F172A]">
                   Totalt å betale ved levering
                 </span>
-                <span className="text-lg font-bold text-[#111827]">
+                <span className="text-lg font-bold text-[#0F172A]">
                   {formatNok(completedOrder.totalRetail)}
                 </span>
               </div>
             </div>
 
-            <p className="text-sm text-[#4B5563]">
+            <p className="text-sm text-[#475569]">
               Fremdriften for både {childName} og hele laget er oppdatert øverst
               på siden. Du betaler først når varene blir levert.
             </p>
@@ -211,7 +211,7 @@ export function SellerOrderForm({
               <button
                 type="button"
                 onClick={() => setCompletedOrder(null)}
-                className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#0F4C3A] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#0A382A] cursor-pointer"
+                className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[#1D4ED8] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF] cursor-pointer"
               >
                 Legg inn en ny bestilling
               </button>
@@ -230,11 +230,11 @@ export function SellerOrderForm({
           <div>
             <h2
               id="velg-produkter-heading"
-              className="text-xl font-bold text-[#111827] sm:text-2xl"
+              className="text-xl font-bold text-[#0F172A] sm:text-2xl"
             >
               Velg produkter fra {childName}
             </h2>
-            <p className="mt-1 text-sm text-[#4B5563]">
+            <p className="mt-1 text-sm text-[#475569]">
               Større pakninger og lavere pris enn vanlig dugnad – betales ved levering.
             </p>
           </div>
@@ -256,8 +256,8 @@ export function SellerOrderForm({
                 onClick={() => setSelectedCategory(category)}
                 className={`min-h-[44px] rounded-xl px-4 py-2 text-sm font-semibold transition-colors cursor-pointer ${
                   active
-                    ? 'bg-[#0F4C3A] text-white'
-                    : 'border border-[#E5E7EB] bg-white text-[#374151] hover:bg-[#F1F5F3]'
+                    ? 'bg-[#1D4ED8] text-white'
+                    : 'border border-[#E2E8F0] bg-white text-[#334155] hover:bg-[#EFF6FF]'
                 }`}
               >
                 {category}
@@ -274,11 +274,11 @@ export function SellerOrderForm({
                 key={product.id}
                 className={`flex flex-col overflow-hidden rounded-2xl border bg-white transition-shadow ${
                   qty > 0
-                    ? 'border-[#0F4C3A] ring-1 ring-[#0F4C3A]/20 shadow-sm'
-                    : 'border-[#E5E7EB]'
+                    ? 'border-[#1D4ED8] ring-1 ring-[#1D4ED8]/20 shadow-sm'
+                    : 'border-[#E2E8F0]'
                 }`}
               >
-                <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F1F5F3]">
+                <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#EFF6FF]">
                   <img
                     src={product.image}
                     alt={`${product.name} – ${product.packSize}`}
@@ -288,8 +288,8 @@ export function SellerOrderForm({
                     decoding="sync"
                     className="h-full w-full object-cover"
                   />
-                  <span className="absolute top-3 left-3 inline-flex items-center gap-1 rounded-full bg-[#FEF3C7] px-3 py-1 text-xs font-semibold text-[#92400E] shadow-xs">
-                    <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span className="absolute top-3 left-3 inline-flex items-center gap-1 rounded-full border border-[#FDBA74] bg-[#FFF7ED] px-3 py-1 text-xs font-semibold text-[#9A3412] shadow-xs">
+                    <Sparkles className="h-3.5 w-3.5 text-[#EA580C]" aria-hidden="true" />
                     Mer for pengene
                   </span>
                 </div>
@@ -297,41 +297,41 @@ export function SellerOrderForm({
                 <div className="flex flex-1 flex-col p-5">
                   <div className="flex items-start justify-between gap-2">
                     <div>
-                      <p className="text-xs font-semibold uppercase tracking-wide text-[#4B5563]">
+                      <p className="text-xs font-semibold uppercase tracking-wide text-[#475569]">
                         {product.category} · {product.packSize}
                       </p>
-                      <h3 className="mt-1 text-lg font-bold text-[#111827]">
+                      <h3 className="mt-1 text-lg font-bold text-[#0F172A]">
                         {product.name}
                       </h3>
                     </div>
                   </div>
 
-                  <p className="mt-2 text-xs font-medium text-[#92400E]">
+                  <p className="mt-2 text-xs font-medium text-[#9A3412]">
                     {product.valueHighlight}
                   </p>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed text-[#374151]">
+                  <p className="mt-2 flex-1 text-sm leading-relaxed text-[#334155]">
                     {product.description}
                   </p>
 
-                  <div className="mt-4 rounded-xl border border-[#E5E7EB] bg-[#FAF9F6] p-3">
+                  <div className="mt-4 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3">
                     <div className="flex items-baseline justify-between gap-2">
-                      <span className="text-xs font-medium text-[#4B5563]">
+                      <span className="text-xs font-medium text-[#475569]">
                         Pris til deg
                       </span>
-                      <span className="text-lg font-bold text-[#111827]">
+                      <span className="text-lg font-bold text-[#0F172A]">
                         {formatNok(product.retailPrice)}
                       </span>
                     </div>
                     <div className="mt-1 flex items-baseline justify-between gap-2 text-xs">
-                      <span className="text-[#4B5563]">Fortjeneste til laget</span>
-                      <span className="font-semibold text-[#0F4C3A]">
+                      <span className="text-[#475569]">Fortjeneste til laget</span>
+                      <span className="font-semibold text-[#15803D]">
                         +{formatNok(product.profitPerUnit)} per pakke
                       </span>
                     </div>
                   </div>
 
                   <div className="mt-4 flex items-center justify-between gap-3">
-                    <span className="text-sm font-medium text-[#374151]">
+                    <span className="text-sm font-medium text-[#334155]">
                       Antall pakker
                     </span>
                     <div className="flex items-center gap-2">
@@ -340,12 +340,12 @@ export function SellerOrderForm({
                         onClick={() => updateQuantity(product.id, -1)}
                         disabled={qty === 0}
                         aria-label={`Fjern én pakke ${product.name}`}
-                        className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#E5E7EB] bg-white text-[#111827] transition-colors hover:bg-[#F1F5F3] disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
+                        className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-[#E2E8F0] bg-white text-[#0F172A] transition-colors hover:bg-[#EFF6FF] disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
                       >
                         <Minus className="h-4 w-4" aria-hidden="true" />
                       </button>
                       <span
-                        className="min-w-[2.25rem] text-center text-base font-bold text-[#111827]"
+                        className="min-w-[2.25rem] text-center text-base font-bold text-[#0F172A]"
                         aria-live="polite"
                       >
                         {qty}
@@ -354,7 +354,7 @@ export function SellerOrderForm({
                         type="button"
                         onClick={() => updateQuantity(product.id, 1)}
                         aria-label={`Legg til én pakke ${product.name}`}
-                        className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#0F4C3A] text-white transition-colors hover:bg-[#0A382A] cursor-pointer"
+                        className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#1D4ED8] text-white transition-colors hover:bg-[#1E40AF] cursor-pointer"
                       >
                         <Plus className="h-4 w-4" aria-hidden="true" />
                       </button>
@@ -371,17 +371,17 @@ export function SellerOrderForm({
       <aside className="lg:col-span-5 xl:col-span-4 lg:sticky lg:top-6">
         <form
           onSubmit={handleSubmit}
-          className="rounded-2xl border border-[#E5E7EB] bg-white p-5 shadow-sm sm:p-6"
+          className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-sm sm:p-6"
         >
-          <div className="flex items-center gap-2.5 border-b border-[#E5E7EB] pb-4">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F1F5F3] text-[#0F4C3A]">
+          <div className="flex items-center gap-2.5 border-b border-[#E2E8F0] pb-4">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EFF6FF] text-[#1D4ED8]">
               <ShoppingBag className="h-5 w-5" aria-hidden="true" />
             </div>
             <div>
-              <h2 className="text-lg font-bold text-[#111827]">
+              <h2 className="text-lg font-bold text-[#0F172A]">
                 Din bestilling hos {childName}
               </h2>
-              <p className="text-xs text-[#4B5563]">
+              <p className="text-xs text-[#475569]">
                 Støtter {teamName} direkte
               </p>
             </div>
@@ -389,26 +389,26 @@ export function SellerOrderForm({
 
           <div className="mt-4 space-y-3">
             {summary.selectedItems.length === 0 ? (
-              <div className="rounded-xl border border-dashed border-[#D1DDD8] bg-[#FAF9F6] p-4 text-center text-sm text-[#4B5563]">
-                <Package className="mx-auto mb-1.5 h-5 w-5 text-[#0F4C3A]" aria-hidden="true" />
+              <div className="rounded-xl border border-dashed border-[#BFDBFE] bg-[#F8FAFC] p-4 text-center text-sm text-[#475569]">
+                <Package className="mx-auto mb-1.5 h-5 w-5 text-[#1D4ED8]" aria-hidden="true" />
                 Bruk <strong>+</strong>-knappene for å legge til ønskede pakker.
               </div>
             ) : (
-              <ul className="divide-y divide-[#E5E7EB] rounded-xl border border-[#E5E7EB] bg-[#FAF9F6] px-3.5">
+              <ul className="divide-y divide-[#E2E8F0] rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5">
                 {summary.selectedItems.map(({ product, quantity }) => (
                   <li
                     key={product.id}
                     className="flex items-center justify-between gap-2 py-2.5 text-sm"
                   >
                     <div>
-                      <p className="font-semibold text-[#111827]">
+                      <p className="font-semibold text-[#0F172A]">
                         {quantity} × {product.name}
                       </p>
-                      <p className="text-xs text-[#0F4C3A]">
+                      <p className="text-xs font-medium text-[#15803D]">
                         +{formatNok(product.profitPerUnit * quantity)} til laget
                       </p>
                     </div>
-                    <span className="font-semibold text-[#111827]">
+                    <span className="font-semibold text-[#0F172A]">
                       {formatNok(product.retailPrice * quantity)}
                     </span>
                   </li>
@@ -416,24 +416,24 @@ export function SellerOrderForm({
               </ul>
             )}
 
-            <div className="rounded-xl bg-[#F1F5F3] p-4 space-y-2">
-              <div className="flex items-center justify-between gap-3 text-sm text-[#374151]">
+            <div className="rounded-xl border border-[#BFDBFE] bg-[#EFF6FF] p-4 space-y-2">
+              <div className="flex items-center justify-between gap-3 text-sm text-[#334155]">
                 <span>Antall valgte pakker</span>
-                <span className="shrink-0 whitespace-nowrap font-semibold text-[#111827]">
+                <span className="shrink-0 whitespace-nowrap font-semibold text-[#0F172A]">
                   {summary.totalPacks} stk
                 </span>
               </div>
-              <div className="flex items-center justify-between gap-3 text-sm text-[#374151]">
+              <div className="flex items-center justify-between gap-3 text-sm text-[#334155]">
                 <span>Totalt å betale ved levering</span>
-                <span className="shrink-0 whitespace-nowrap text-lg font-bold text-[#111827]">
+                <span className="shrink-0 whitespace-nowrap text-lg font-bold text-[#0F172A]">
                   {formatNok(summary.totalRetail)}
                 </span>
               </div>
-              <div className="flex items-center justify-between gap-3 border-t border-[#D1DDD8] pt-2 text-sm">
-                <span className="font-semibold text-[#0F4C3A]">
+              <div className="flex items-center justify-between gap-3 border-t border-[#BFDBFE] pt-2 text-sm">
+                <span className="font-semibold text-[#1D4ED8]">
                   Fortjeneste til {teamName}
                 </span>
-                <span className="shrink-0 whitespace-nowrap text-base font-bold text-[#0F4C3A]">
+                <span className="shrink-0 whitespace-nowrap text-base font-bold text-[#15803D]">
                   +{formatNok(summary.totalProfit)}
                 </span>
               </div>
@@ -441,7 +441,7 @@ export function SellerOrderForm({
           </div>
 
           <div className="mt-5 space-y-4">
-            <h3 className="text-sm font-bold uppercase tracking-wide text-[#374151]">
+            <h3 className="text-sm font-bold uppercase tracking-wide text-[#334155]">
               Dine kontaktopplysninger
             </h3>
 
@@ -462,7 +462,7 @@ export function SellerOrderForm({
             <div>
               <label
                 htmlFor="buyer-name"
-                className="block text-sm font-semibold text-[#111827]"
+                className="block text-sm font-semibold text-[#0F172A]"
               >
                 Fullt navn
               </label>
@@ -476,14 +476,14 @@ export function SellerOrderForm({
                 value={buyerName}
                 onChange={(e) => setBuyerName(e.target.value)}
                 placeholder="F.eks. Kari Nordmann"
-                className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2.5 text-sm text-[#111827] placeholder:text-[#6B7280]"
+                className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] placeholder:text-[#64748B]"
               />
             </div>
 
             <div>
               <label
                 htmlFor="buyer-email"
-                className="block text-sm font-semibold text-[#111827]"
+                className="block text-sm font-semibold text-[#0F172A]"
               >
                 E-postadresse
               </label>
@@ -496,14 +496,14 @@ export function SellerOrderForm({
                 value={buyerEmail}
                 onChange={(e) => setBuyerEmail(e.target.value)}
                 placeholder="kari@epost.no"
-                className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2.5 text-sm text-[#111827] placeholder:text-[#6B7280]"
+                className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] placeholder:text-[#64748B]"
               />
             </div>
 
             <div>
               <label
                 htmlFor="buyer-phone"
-                className="block text-sm font-semibold text-[#111827]"
+                className="block text-sm font-semibold text-[#0F172A]"
               >
                 Telefonnummer
               </label>
@@ -517,17 +517,17 @@ export function SellerOrderForm({
                 value={buyerPhone}
                 onChange={(e) => setBuyerPhone(e.target.value)}
                 placeholder="900 12 345"
-                className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2.5 text-sm text-[#111827] placeholder:text-[#6B7280]"
+                className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] placeholder:text-[#64748B]"
               />
             </div>
 
             <div>
               <label
                 htmlFor="delivery-note"
-                className="block text-sm font-semibold text-[#111827]"
+                className="block text-sm font-semibold text-[#0F172A]"
               >
                 Leveringsbeskjed{' '}
-                <span className="font-normal text-[#4B5563]">(valgfri)</span>
+                <span className="font-normal text-[#475569]">(valgfri)</span>
               </label>
               <textarea
                 id="delivery-note"
@@ -537,7 +537,7 @@ export function SellerOrderForm({
                 value={deliveryNote}
                 onChange={(e) => setDeliveryNote(e.target.value)}
                 placeholder="F.eks. adresse, størrelse på sokker eller når det passer best"
-                className="mt-1.5 block w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2.5 text-sm text-[#111827] placeholder:text-[#6B7280]"
+                className="mt-1.5 block w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] placeholder:text-[#64748B]"
               />
             </div>
 
@@ -553,15 +553,15 @@ export function SellerOrderForm({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#0F4C3A] px-5 py-3 text-base font-semibold text-white transition-colors hover:bg-[#0A382A] disabled:cursor-not-allowed disabled:opacity-60 cursor-pointer"
+              className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-5 py-3 text-base font-semibold text-white transition-colors hover:bg-[#1E40AF] disabled:cursor-not-allowed disabled:opacity-60 cursor-pointer"
             >
               {isSubmitting
                 ? 'Sender bestilling...'
                 : `Send bestilling (${formatNok(summary.totalRetail)})`}
             </button>
 
-            <p className="flex items-start gap-2 text-xs leading-relaxed text-[#4B5563]">
-              <Truck className="mt-0.5 h-4 w-4 shrink-0 text-[#0F4C3A]" aria-hidden="true" />
+            <p className="flex items-start gap-2 text-xs leading-relaxed text-[#475569]">
+              <Truck className="mt-0.5 h-4 w-4 shrink-0 text-[#1D4ED8]" aria-hidden="true" />
               <span>
                 Ingen forhåndsbetaling – du betaler enkelt når {childName} eller
                 laget leverer varene.

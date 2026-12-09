@@ -1,19 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-  --color-canvas: #FAF9F6;
+  --color-canvas: #F8FAFC;
   --color-surface: #FFFFFF;
-  --color-sage: #F1F5F3;
-  --color-primary: #0F4C3A;
-  --color-primary-hover: #0A382A;
-  --color-accent: #D97706;
-  --color-accent-text: #92400E;
-  --color-accent-dark: #B45309;
-  --color-ink: #111827;
-  --color-ink-secondary: #374151;
-  --color-ink-muted: #4B5563;
-  --color-border: #E5E7EB;
-  --color-border-sage: #D1DDD8;
+  --color-sage: #EFF6FF;
+  --color-primary: #1D4ED8;
+  --color-primary-hover: #1E40AF;
+  --color-accent: #EA580C;
+  --color-accent-text: #9A3412;
+  --color-accent-dark: #C2410C;
+  --color-success: #15803D;
+  --color-success-bg: #F0FDF4;
+  --color-ink: #0F172A;
+  --color-ink-secondary: #334155;
+  --color-ink-muted: #475569;
+  --color-border: #E2E8F0;
+  --color-border-sage: #BFDBFE;
 }
 
 @theme inline {
@@ -24,8 +26,8 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: #FAF9F6;
-  color: #111827;
+  background-color: #F8FAFC;
+  color: #0F172A;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -43,8 +45,8 @@ html {
 }
 
 body {
-  background-color: #FAF9F6;
-  color: #111827;
+  background-color: #F8FAFC;
+  color: #0F172A;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -60,6 +62,6 @@ h6 {
 }
 
 :focus-visible {
-  outline: 2px solid #0F4C3A;
+  outline: 2px solid #1D4ED8;
   outline-offset: 2px;
 }

@@ -352,14 +352,14 @@ export function PortalClient({
     return (
       <div className="mx-auto max-w-4xl">
         <div className="mb-8 text-center">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F1F5F3] px-3.5 py-1 text-xs font-semibold text-[#0F4C3A]">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EFF6FF] px-3.5 py-1 text-xs font-semibold text-[#1D4ED8]">
             <KeyRound className="h-3.5 w-3.5" aria-hidden="true" />
             Lagportal for foreldre, deltakere og lagleder
           </span>
-          <h1 className="mt-3 text-3xl font-bold tracking-tight text-[#111827] sm:text-4xl">
+          <h1 className="mt-3 text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
             Logg inn på Min side
           </h1>
-          <p className="mt-2 text-base text-[#4B5563]">
+          <p className="mt-2 text-base text-[#475569]">
             Se hvor mye hele laget har tjent hittil, ditt eget bidrag og del din
             unike salgsside.
           </p>
@@ -367,8 +367,8 @@ export function PortalClient({
 
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
           {/* Innloggingsskjema */}
-          <section className="rounded-2xl border border-[#E5E7EB] bg-white p-6 shadow-sm sm:p-8 lg:col-span-7">
-            <h2 className="text-xl font-bold text-[#111827]">
+          <section className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm sm:p-8 lg:col-span-7">
+            <h2 className="text-xl font-bold text-[#0F172A]">
               Logg inn med e-post og passord
             </h2>
 
@@ -376,7 +376,7 @@ export function PortalClient({
               <div>
                 <label
                   htmlFor="login-email"
-                  className="block text-sm font-semibold text-[#111827]"
+                  className="block text-sm font-semibold text-[#0F172A]"
                 >
                   E-postadresse
                 </label>
@@ -389,14 +389,14 @@ export function PortalClient({
                   value={loginEmail}
                   onChange={(e) => setLoginEmail(e.target.value)}
                   placeholder="din@epost.no"
-                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2.5 text-sm text-[#111827]"
+                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0F172A]"
                 />
               </div>
 
               <div>
                 <label
                   htmlFor="login-password"
-                  className="block text-sm font-semibold text-[#111827]"
+                  className="block text-sm font-semibold text-[#0F172A]"
                 >
                   Passord
                 </label>
@@ -409,7 +409,7 @@ export function PortalClient({
                   value={loginPassword}
                   onChange={(e) => setLoginPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2.5 text-sm text-[#111827]"
+                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0F172A]"
                 />
               </div>
 
@@ -425,7 +425,7 @@ export function PortalClient({
               <button
                 type="submit"
                 disabled={isLoggingIn}
-                className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#0F4C3A] px-5 py-3 text-base font-semibold text-white transition-colors hover:bg-[#0A382A] disabled:opacity-60 cursor-pointer"
+                className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-5 py-3 text-base font-semibold text-white transition-colors hover:bg-[#1E40AF] disabled:opacity-60 cursor-pointer"
               >
                 <LogIn className="h-4 w-4" aria-hidden="true" />
                 <span>{isLoggingIn ? 'Logger inn...' : 'Logg inn'}</span>
@@ -434,11 +434,11 @@ export function PortalClient({
           </section>
 
           {/* Demo-tilgang boks */}
-          <aside className="rounded-2xl border border-[#D1DDD8] bg-[#F1F5F3] p-6 sm:p-7 lg:col-span-5">
-            <h2 className="text-lg font-bold text-[#0F4C3A]">
+          <aside className="rounded-2xl border border-[#BFDBFE] bg-[#EFF6FF] p-6 sm:p-7 lg:col-span-5">
+            <h2 className="text-lg font-bold text-[#1D4ED8]">
               Demo-tilgang (test portalen med ett klikk)
             </h2>
-            <p className="mt-2 text-sm leading-relaxed text-[#374151]">
+            <p className="mt-2 text-sm leading-relaxed text-[#334155]">
               Test den komplette portalen med eksempeldata for{' '}
               <strong>Nordstrand G2013 Fotball</strong>. Du kan registrere
               salg, opprette nye barn og endre sparemål uten å skrive passord.
@@ -451,7 +451,7 @@ export function PortalClient({
                 onClick={() =>
                   performLogin('henrik@nordstrand-demo.no', 'dugnad2026')
                 }
-                className="flex min-h-[52px] w-full flex-col items-start rounded-xl bg-[#0F4C3A] px-4 py-3 text-left text-white transition-colors hover:bg-[#0A382A] disabled:opacity-60 cursor-pointer"
+                className="flex min-h-[52px] w-full flex-col items-start rounded-xl bg-[#1D4ED8] px-4 py-3 text-left text-white transition-colors hover:bg-[#1E40AF] disabled:opacity-60 cursor-pointer"
               >
                 <span className="text-sm font-bold">
                   Logg inn som Lagleder (Henrik Solberg)
@@ -467,23 +467,23 @@ export function PortalClient({
                 onClick={() =>
                   performLogin('maja@nordstrand-demo.no', 'dugnad2026')
                 }
-                className="flex min-h-[52px] w-full flex-col items-start rounded-xl border border-[#0F4C3A]/30 bg-white px-4 py-3 text-left text-[#111827] transition-colors hover:bg-[#FAF9F6] disabled:opacity-60 cursor-pointer"
+                className="flex min-h-[52px] w-full flex-col items-start rounded-xl border border-[#1D4ED8]/30 bg-white px-4 py-3 text-left text-[#0F172A] transition-colors hover:bg-[#F8FAFC] disabled:opacity-60 cursor-pointer"
               >
-                <span className="text-sm font-bold text-[#0F4C3A]">
+                <span className="text-sm font-bold text-[#1D4ED8]">
                   Logg inn som Forelder/Deltaker (Ingrid &amp; Maja)
                 </span>
-                <span className="mt-0.5 text-xs text-[#4B5563]">
+                <span className="mt-0.5 text-xs text-[#475569]">
                   Se lagets total, eget bidrag og registrer dørsalg
                 </span>
               </button>
             </div>
 
-            <div className="mt-5 border-t border-[#D1DDD8] pt-4 text-xs text-[#4B5563]">
+            <div className="mt-5 border-t border-[#BFDBFE] pt-4 text-xs text-[#475569]">
               <p>
                 Vil du heller se hvordan en offentlig lagside ser ut først?{' '}
                 <Link
                   href="/lag/nordstrand-g2013"
-                  className="font-semibold text-[#0F4C3A] underline underline-offset-2"
+                  className="font-semibold text-[#1D4ED8] underline underline-offset-2"
                 >
                   Åpne Nordstrand G2013 Fotball
                 </Link>
@@ -518,35 +518,35 @@ export function PortalClient({
   return (
     <div className="space-y-8">
       {/* Toppbar */}
-      <header className="rounded-2xl border border-[#E5E7EB] bg-white p-5 shadow-sm sm:p-7">
+      <header className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-sm sm:p-7">
         <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
           <div className="space-y-2">
             <div className="flex flex-wrap items-center gap-2">
               {user.role === 'LEADER' ? (
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0F4C3A] px-3 py-1 text-xs font-semibold text-white">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#1D4ED8] px-3 py-1 text-xs font-semibold text-white">
                   <Award className="h-3.5 w-3.5" aria-hidden="true" />
                   Lagleder
                 </span>
               ) : (
-                <span className="inline-flex items-center rounded-full bg-[#FEF3C7] px-3 py-1 text-xs font-semibold text-[#92400E]">
+                <span className="inline-flex items-center rounded-full border border-[#FDBA74] bg-[#FFF7ED] px-3 py-1 text-xs font-semibold text-[#9A3412]">
                   Deltaker / Forelder
                 </span>
               )}
               <Link
                 href={`/lag/${dashboard.team.slug}`}
-                className="inline-flex items-center gap-1 rounded-full bg-[#F1F5F3] px-3 py-1 text-xs font-semibold text-[#0F4C3A] hover:underline"
+                className="inline-flex items-center gap-1 rounded-full bg-[#EFF6FF] px-3 py-1 text-xs font-semibold text-[#1D4ED8] hover:underline"
               >
                 <Users className="h-3.5 w-3.5" aria-hidden="true" />
                 {dashboard.team.name}
               </Link>
             </div>
 
-            <h1 className="text-2xl font-bold tracking-tight text-[#111827] sm:text-3xl">
+            <h1 className="text-2xl font-bold tracking-tight text-[#0F172A] sm:text-3xl">
               Hei, {user.name}
             </h1>
-            <p className="text-sm text-[#4B5563]">
+            <p className="text-sm text-[#475569]">
               Salgsside knyttet til:{' '}
-              <strong className="font-semibold text-[#111827]">
+              <strong className="font-semibold text-[#0F172A]">
                 {user.childName}
               </strong>{' '}
               (eksempeldata for testing)
@@ -556,7 +556,7 @@ export function PortalClient({
           <div className="flex flex-wrap items-center gap-2.5">
             <Link
               href={`/selger/${user.sellerSlug}`}
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#0F4C3A] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#0A382A]"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF]"
             >
               <span>Åpne min salgsside</span>
               <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -572,9 +572,9 @@ export function PortalClient({
             <button
               type="button"
               onClick={handleLogout}
-              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-[#E5E7EB] bg-[#FAF9F6] px-4 py-2 text-sm font-semibold text-[#111827] transition-colors hover:bg-[#F1F5F3] cursor-pointer"
+              className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#EFF6FF] cursor-pointer"
             >
-              <LogOut className="h-4 w-4 text-[#4B5563]" aria-hidden="true" />
+              <LogOut className="h-4 w-4 text-[#475569]" aria-hidden="true" />
               <span>Logg ut</span>
             </button>
           </div>
@@ -587,14 +587,14 @@ export function PortalClient({
         className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4"
       >
         {/* Kort 1: Laget har tjent så langt */}
-        <article className="rounded-2xl border border-[#D1DDD8] bg-[#F1F5F3] p-5">
+        <article className="rounded-2xl border border-[#BFDBFE] bg-[#EFF6FF] p-5">
           <div className="flex items-center justify-between gap-2">
-            <p className="text-xs font-semibold uppercase tracking-wide text-[#0F4C3A]">
+            <p className="text-xs font-semibold uppercase tracking-wide text-[#1D4ED8]">
               Laget har tjent så langt
             </p>
-            <Target className="h-4 w-4 text-[#0F4C3A]" aria-hidden="true" />
+            <Target className="h-4 w-4 text-[#1D4ED8]" aria-hidden="true" />
           </div>
-          <p className="mt-2 text-2xl font-bold text-[#0F4C3A] sm:text-3xl">
+          <p className="mt-2 text-2xl font-bold text-[#15803D] sm:text-3xl">
             {formatNok(dashboard.totalProfit)}
           </p>
           <div
@@ -606,28 +606,28 @@ export function PortalClient({
             aria-label="Lagets fremgang mot sparemål"
           >
             <div
-              className="h-full rounded-full bg-[#0F4C3A] transition-all duration-500"
+              className="h-full rounded-full bg-[#16A34A] transition-all duration-500"
               style={{ width: `${clampedTeamPercent}%` }}
             />
           </div>
-          <p className="mt-2 text-xs font-medium text-[#374151]">
+          <p className="mt-2 text-xs font-medium text-[#334155]">
             {dashboard.progressPercent} % av mål ({formatNok(dashboard.team.goalAmount)})
           </p>
         </article>
 
         {/* Kort 2: Ditt bidrag til laget */}
-        <article className="rounded-2xl border border-[#E5E7EB] bg-white p-5">
+        <article className="rounded-2xl border border-[#E2E8F0] bg-white p-5">
           <div className="flex items-center justify-between gap-2">
-            <p className="text-xs font-semibold uppercase tracking-wide text-[#4B5563]">
+            <p className="text-xs font-semibold uppercase tracking-wide text-[#475569]">
               Ditt bidrag til laget
             </p>
-            <TrendingUp className="h-4 w-4 text-[#D97706]" aria-hidden="true" />
+            <TrendingUp className="h-4 w-4 text-[#EA580C]" aria-hidden="true" />
           </div>
-          <p className="mt-2 text-2xl font-bold text-[#111827] sm:text-3xl">
+          <p className="mt-2 text-2xl font-bold text-[#0F172A] sm:text-3xl">
             {formatNok(myStats?.totalProfit ?? 0)}
           </p>
-          <p className="mt-2 text-xs text-[#374151]">
-            <strong className="font-semibold text-[#0F4C3A]">
+          <p className="mt-2 text-xs text-[#334155]">
+            <strong className="font-semibold text-[#15803D]">
               {myStats?.shareOfTeamProfitPercent ?? 0} %
             </strong>{' '}
             av lagets totale inntjening ({user.childName})
@@ -635,19 +635,19 @@ export function PortalClient({
         </article>
 
         {/* Kort 3: Dine solgte pakker */}
-        <article className="rounded-2xl border border-[#E5E7EB] bg-white p-5">
+        <article className="rounded-2xl border border-[#E2E8F0] bg-white p-5">
           <div className="flex items-center justify-between gap-2">
-            <p className="text-xs font-semibold uppercase tracking-wide text-[#4B5563]">
+            <p className="text-xs font-semibold uppercase tracking-wide text-[#475569]">
               Dine solgte pakker
             </p>
-            <Package className="h-4 w-4 text-[#0F4C3A]" aria-hidden="true" />
+            <Package className="h-4 w-4 text-[#1D4ED8]" aria-hidden="true" />
           </div>
-          <p className="mt-2 text-2xl font-bold text-[#111827] sm:text-3xl">
+          <p className="mt-2 text-2xl font-bold text-[#0F172A] sm:text-3xl">
             {myStats?.totalPacks ?? 0} stk
           </p>
-          <p className="mt-2 text-xs text-[#374151]">
+          <p className="mt-2 text-xs text-[#334155]">
             Fordelt på{' '}
-            <strong className="font-semibold text-[#111827]">
+            <strong className="font-semibold text-[#0F172A]">
               {myStats?.orderCount ?? 0} bestillinger
             </strong>{' '}
             ({formatNok(myStats?.totalRetail ?? 0)} omsatt)
@@ -655,19 +655,19 @@ export function PortalClient({
         </article>
 
         {/* Kort 4: Lagets totalt solgte pakker */}
-        <article className="rounded-2xl border border-[#E5E7EB] bg-white p-5">
+        <article className="rounded-2xl border border-[#E2E8F0] bg-white p-5">
           <div className="flex items-center justify-between gap-2">
-            <p className="text-xs font-semibold uppercase tracking-wide text-[#4B5563]">
+            <p className="text-xs font-semibold uppercase tracking-wide text-[#475569]">
               Lagets totalt solgte pakker
             </p>
-            <ShoppingBag className="h-4 w-4 text-[#0F4C3A]" aria-hidden="true" />
+            <ShoppingBag className="h-4 w-4 text-[#1D4ED8]" aria-hidden="true" />
           </div>
-          <p className="mt-2 text-2xl font-bold text-[#111827] sm:text-3xl">
+          <p className="mt-2 text-2xl font-bold text-[#0F172A] sm:text-3xl">
             {dashboard.totalPacks} stk
           </p>
-          <p className="mt-2 text-xs text-[#374151]">
+          <p className="mt-2 text-xs text-[#334155]">
             Samlet omsetning:{' '}
-            <strong className="font-semibold text-[#111827]">
+            <strong className="font-semibold text-[#0F172A]">
               {formatNok(dashboard.totalRetail)}
             </strong>
           </p>
@@ -679,22 +679,22 @@ export function PortalClient({
         {/* Registrer manuelt salg */}
         <section
           aria-labelledby="manual-sale-heading"
-          className={`rounded-2xl border border-[#E5E7EB] bg-white p-6 shadow-xs ${
+          className={`rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs ${
             user.role === 'LEADER' ? 'lg:col-span-6' : 'lg:col-span-12'
           }`}
         >
           <div className="flex items-center gap-2.5">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F1F5F3] text-[#0F4C3A]">
+            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EFF6FF] text-[#1D4ED8]">
               <PlusCircle className="h-5 w-5" aria-hidden="true" />
             </div>
             <div>
               <h2
                 id="manual-sale-heading"
-                className="text-lg font-bold text-[#111827]"
+                className="text-lg font-bold text-[#0F172A]"
               >
                 Registrer manuelt salg (dør-til-dør / forhåndssalg)
               </h2>
-              <p className="text-xs text-[#4B5563]">
+              <p className="text-xs text-[#475569]">
                 Legg inn salg du har avtalt ansikt til ansikt, så teller de med
                 i oversikten.
               </p>
@@ -706,7 +706,7 @@ export function PortalClient({
               <div className="sm:col-span-2">
                 <label
                   htmlFor="manual-product"
-                  className="block text-sm font-semibold text-[#111827]"
+                  className="block text-sm font-semibold text-[#0F172A]"
                 >
                   Produkt
                 </label>
@@ -714,7 +714,7 @@ export function PortalClient({
                   id="manual-product"
                   value={manualProductId}
                   onChange={(e) => setManualProductId(e.target.value)}
-                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3 py-2 text-sm text-[#111827]"
+                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-sm text-[#0F172A]"
                 >
                   {products.map((product) => (
                     <option key={product.id} value={product.id}>
@@ -728,7 +728,7 @@ export function PortalClient({
               <div>
                 <label
                   htmlFor="manual-qty"
-                  className="block text-sm font-semibold text-[#111827]"
+                  className="block text-sm font-semibold text-[#0F172A]"
                 >
                   Antall
                 </label>
@@ -744,7 +744,7 @@ export function PortalClient({
                       Math.max(1, Math.min(200, Number(e.target.value) || 1))
                     )
                   }
-                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm text-[#0F172A]"
                 />
               </div>
             </div>
@@ -753,7 +753,7 @@ export function PortalClient({
               <div>
                 <label
                   htmlFor="manual-seller"
-                  className="block text-sm font-semibold text-[#111827]"
+                  className="block text-sm font-semibold text-[#0F172A]"
                 >
                   Registrer salget på deltaker
                 </label>
@@ -761,7 +761,7 @@ export function PortalClient({
                   id="manual-seller"
                   value={manualSellerId}
                   onChange={(e) => setManualSellerId(e.target.value)}
-                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3 py-2 text-sm text-[#111827]"
+                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-sm text-[#0F172A]"
                 >
                   {dashboard.sellers.map((entry) => (
                     <option key={entry.seller.id} value={entry.seller.id}>
@@ -776,7 +776,7 @@ export function PortalClient({
               <div>
                 <label
                   htmlFor="manual-buyer"
-                  className="block text-sm font-semibold text-[#111827]"
+                  className="block text-sm font-semibold text-[#0F172A]"
                 >
                   Kjøpers navn
                 </label>
@@ -789,17 +789,17 @@ export function PortalClient({
                   value={manualBuyerName}
                   onChange={(e) => setManualBuyerName(e.target.value)}
                   placeholder="F.eks. Bestemor Astrid"
-                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm text-[#0F172A]"
                 />
               </div>
 
               <div>
                 <label
                   htmlFor="manual-phone"
-                  className="block text-sm font-semibold text-[#111827]"
+                  className="block text-sm font-semibold text-[#0F172A]"
                 >
                   Telefon{' '}
-                  <span className="font-normal text-[#4B5563]">(valgfri)</span>
+                  <span className="font-normal text-[#475569]">(valgfri)</span>
                 </label>
                 <input
                   id="manual-phone"
@@ -808,7 +808,7 @@ export function PortalClient({
                   value={manualBuyerPhone}
                   onChange={(e) => setManualBuyerPhone(e.target.value)}
                   placeholder="900 12 345"
-                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                  className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm text-[#0F172A]"
                 />
               </div>
             </div>
@@ -816,10 +816,10 @@ export function PortalClient({
             <div>
               <label
                 htmlFor="manual-note"
-                className="block text-sm font-semibold text-[#111827]"
+                className="block text-sm font-semibold text-[#0F172A]"
               >
                 Merknad{' '}
-                <span className="font-normal text-[#4B5563]">(valgfri)</span>
+                <span className="font-normal text-[#475569]">(valgfri)</span>
               </label>
               <input
                 id="manual-note"
@@ -828,18 +828,18 @@ export function PortalClient({
                 value={manualNote}
                 onChange={(e) => setManualNote(e.target.value)}
                 placeholder="F.eks. leveres neste tirsdag"
-                className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm text-[#0F172A]"
               />
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-[#FAF9F6] px-4 py-3 text-sm">
-              <span className="text-[#374151]">
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-[#F8FAFC] px-4 py-3 text-sm">
+              <span className="text-[#334155]">
                 Salgssum:{' '}
-                <strong className="text-[#111827]">
+                <strong className="text-[#0F172A]">
                   {formatNok(previewManualRetail)}
                 </strong>
               </span>
-              <span className="font-semibold text-[#0F4C3A]">
+              <span className="font-semibold text-[#15803D]">
                 Fortjeneste til laget: +{formatNok(previewManualProfit)}
               </span>
             </div>
@@ -856,7 +856,7 @@ export function PortalClient({
             {manualSuccess && (
               <div
                 role="status"
-                className="flex items-center gap-2 rounded-xl border border-[#0F4C3A]/30 bg-[#F1F5F3] px-4 py-3 text-sm font-medium text-[#0F4C3A]"
+                className="flex items-center gap-2 rounded-xl border border-[#BBF7D0] bg-[#F0FDF4] px-4 py-3 text-sm font-medium text-[#15803D]"
               >
                 <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span>{manualSuccess}</span>
@@ -866,7 +866,7 @@ export function PortalClient({
             <button
               type="submit"
               disabled={manualLoading}
-              className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl bg-[#0F4C3A] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#0A382A] disabled:opacity-60 cursor-pointer"
+              className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF] disabled:opacity-60 cursor-pointer"
             >
               <PlusCircle className="h-4 w-4" aria-hidden="true" />
               <span>
@@ -883,19 +883,19 @@ export function PortalClient({
             className="space-y-6 lg:col-span-6"
           >
             {/* 1. Legg til nytt barn */}
-            <div className="rounded-2xl border border-[#D1DDD8] bg-white p-6 shadow-xs">
+            <div className="rounded-2xl border border-[#BFDBFE] bg-white p-6 shadow-xs">
               <div className="flex items-center gap-2.5">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FEF3C7] text-[#92400E]">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#FDBA74] bg-[#FFF7ED] text-[#EA580C]">
                   <UserPlus className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <div>
                   <h2
                     id="leader-panel-heading"
-                    className="text-lg font-bold text-[#111827]"
+                    className="text-lg font-bold text-[#0F172A]"
                   >
                     Lagleder: Legg til nytt barn / ny deltaker
                   </h2>
-                  <p className="text-xs text-[#4B5563]">
+                  <p className="text-xs text-[#475569]">
                     Oppretter konto og genererer automatisk en unik salgsside.
                   </p>
                 </div>
@@ -909,7 +909,7 @@ export function PortalClient({
                   <div>
                     <label
                       htmlFor="new-child-name"
-                      className="block text-sm font-semibold text-[#111827]"
+                      className="block text-sm font-semibold text-[#0F172A]"
                     >
                       Barnets navn
                     </label>
@@ -922,14 +922,14 @@ export function PortalClient({
                       value={newChildName}
                       onChange={(e) => setNewChildName(e.target.value)}
                       placeholder="F.eks. Lukas Hansen"
-                      className="mt-1 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                      className="mt-1 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm text-[#0F172A]"
                     />
                   </div>
 
                   <div>
                     <label
                       htmlFor="new-guardian-name"
-                      className="block text-sm font-semibold text-[#111827]"
+                      className="block text-sm font-semibold text-[#0F172A]"
                     >
                       Foresattes navn
                     </label>
@@ -942,7 +942,7 @@ export function PortalClient({
                       value={newGuardianName}
                       onChange={(e) => setNewGuardianName(e.target.value)}
                       placeholder="F.eks. Anne Hansen"
-                      className="mt-1 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                      className="mt-1 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm text-[#0F172A]"
                     />
                   </div>
                 </div>
@@ -951,7 +951,7 @@ export function PortalClient({
                   <div>
                     <label
                       htmlFor="new-seller-email"
-                      className="block text-sm font-semibold text-[#111827]"
+                      className="block text-sm font-semibold text-[#0F172A]"
                     >
                       E-postadresse
                     </label>
@@ -963,14 +963,14 @@ export function PortalClient({
                       value={newSellerEmail}
                       onChange={(e) => setNewSellerEmail(e.target.value)}
                       placeholder="anne@epost.no"
-                      className="mt-1 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                      className="mt-1 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm text-[#0F172A]"
                     />
                   </div>
 
                   <div>
                     <label
                       htmlFor="new-seller-password"
-                      className="block text-sm font-semibold text-[#111827]"
+                      className="block text-sm font-semibold text-[#0F172A]"
                     >
                       Midlertidig passord
                     </label>
@@ -982,7 +982,7 @@ export function PortalClient({
                       maxLength={128}
                       value={newSellerPassword}
                       onChange={(e) => setNewSellerPassword(e.target.value)}
-                      className="mt-1 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                      className="mt-1 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm text-[#0F172A]"
                     />
                   </div>
                 </div>
@@ -990,10 +990,10 @@ export function PortalClient({
                 <div>
                   <label
                     htmlFor="new-personal-message"
-                    className="block text-sm font-semibold text-[#111827]"
+                    className="block text-sm font-semibold text-[#0F172A]"
                   >
                     Personlig hilsen på salgssiden{' '}
-                    <span className="font-normal text-[#4B5563]">
+                    <span className="font-normal text-[#475569]">
                       (valgfri)
                     </span>
                   </label>
@@ -1004,7 +1004,7 @@ export function PortalClient({
                     value={newPersonalMessage}
                     onChange={(e) => setNewPersonalMessage(e.target.value)}
                     placeholder="La stå tom for standard hilsen"
-                    className="mt-1 block w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                    className="mt-1 block w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm text-[#0F172A]"
                   />
                 </div>
 
@@ -1020,9 +1020,9 @@ export function PortalClient({
                 {createdSellerResult && (
                   <div
                     role="status"
-                    className="space-y-3 rounded-xl border border-[#0F4C3A]/30 bg-[#F1F5F3] p-4"
+                    className="space-y-3 rounded-xl border border-[#BFDBFE] bg-[#EFF6FF] p-4"
                   >
-                    <div className="flex items-start gap-2 text-sm font-semibold text-[#0F4C3A]">
+                    <div className="flex items-start gap-2 text-sm font-semibold text-[#1D4ED8]">
                       <CheckCircle2
                         className="mt-0.5 h-4 w-4 shrink-0"
                         aria-hidden="true"
@@ -1035,7 +1035,7 @@ export function PortalClient({
                     <div className="flex flex-wrap items-center gap-2.5">
                       <Link
                         href={createdSellerResult.url}
-                        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-[#0F4C3A] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#0A382A]"
+                        className="inline-flex min-h-[44px] items-center gap-1.5 rounded-xl bg-[#1D4ED8] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#1E40AF]"
                       >
                         <span>Åpne {createdSellerResult.url}</span>
                         <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1052,7 +1052,7 @@ export function PortalClient({
                 <button
                   type="submit"
                   disabled={createSellerLoading}
-                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl bg-[#0F4C3A] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#0A382A] disabled:opacity-60 cursor-pointer"
+                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF] disabled:opacity-60 cursor-pointer"
                 >
                   <UserPlus className="h-4 w-4" aria-hidden="true" />
                   <span>
@@ -1065,16 +1065,16 @@ export function PortalClient({
             </div>
 
             {/* 2. Oppdater sparemål */}
-            <div className="rounded-2xl border border-[#E5E7EB] bg-white p-6 shadow-xs">
+            <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
               <div className="flex items-center gap-2.5">
-                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F1F5F3] text-[#0F4C3A]">
+                <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#EFF6FF] text-[#1D4ED8]">
                   <Target className="h-5 w-5" aria-hidden="true" />
                 </div>
                 <div>
-                  <h2 className="text-lg font-bold text-[#111827]">
+                  <h2 className="text-lg font-bold text-[#0F172A]">
                     Oppdater lagets sparemål
                   </h2>
-                  <p className="text-xs text-[#4B5563]">
+                  <p className="text-xs text-[#475569]">
                     Nåværende mål: {formatNok(dashboard.team.goalAmount)}
                   </p>
                 </div>
@@ -1087,7 +1087,7 @@ export function PortalClient({
                 <div className="flex-1">
                   <label
                     htmlFor="team-goal-input"
-                    className="block text-sm font-semibold text-[#111827]"
+                    className="block text-sm font-semibold text-[#0F172A]"
                   >
                     Nytt sparemål (kr)
                   </label>
@@ -1100,13 +1100,13 @@ export function PortalClient({
                     required
                     value={goalInput}
                     onChange={(e) => setGoalInput(e.target.value)}
-                    className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E5E7EB] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                    className="mt-1.5 block min-h-[44px] w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-sm text-[#0F172A]"
                   />
                 </div>
                 <button
                   type="submit"
                   disabled={goalLoading}
-                  className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[#0F4C3A] bg-white px-5 py-2.5 text-sm font-semibold text-[#0F4C3A] transition-colors hover:bg-[#F1F5F3] disabled:opacity-60 cursor-pointer"
+                  className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[#1D4ED8] bg-white px-5 py-2.5 text-sm font-semibold text-[#1D4ED8] transition-colors hover:bg-[#EFF6FF] disabled:opacity-60 cursor-pointer"
                 >
                   {goalLoading ? 'Oppdaterer...' : 'Oppdater mål'}
                 </button>
@@ -1123,7 +1123,7 @@ export function PortalClient({
               {goalSuccess && (
                 <p
                   role="status"
-                  className="mt-3 text-sm font-medium text-[#0F4C3A]"
+                  className="mt-3 text-sm font-medium text-[#15803D]"
                 >
                   {goalSuccess}
                 </p>
@@ -1136,24 +1136,24 @@ export function PortalClient({
       {/* Lagets oversikt – Alle ungenes bidrag */}
       <section
         aria-labelledby="team-contributions-heading"
-        className="rounded-2xl border border-[#E5E7EB] bg-white p-6 shadow-xs"
+        className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs"
       >
         <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h2
               id="team-contributions-heading"
-              className="text-xl font-bold text-[#111827]"
+              className="text-xl font-bold text-[#0F172A]"
             >
               Lagets oversikt – Alle ungenes bidrag
             </h2>
-            <p className="mt-1 text-sm text-[#4B5563]">
+            <p className="mt-1 text-sm text-[#475569]">
               Alle deltakere på {dashboard.team.name} og hvor mye hver enkelt har
               tjent inn til felleskassa.
             </p>
           </div>
           <Link
             href={`/lag/${dashboard.team.slug}`}
-            className="inline-flex min-h-[44px] items-center gap-1.5 self-start rounded-xl border border-[#E5E7EB] px-3.5 py-2 text-sm font-semibold text-[#0F4C3A] hover:bg-[#F1F5F3]"
+            className="inline-flex min-h-[44px] items-center gap-1.5 self-start rounded-xl border border-[#E2E8F0] px-3.5 py-2 text-sm font-semibold text-[#1D4ED8] hover:bg-[#EFF6FF]"
           >
             <span>Se offentlig lagside</span>
             <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -1169,34 +1169,34 @@ export function PortalClient({
                 key={entry.seller.id}
                 className={`rounded-xl border p-4 ${
                   isOwn
-                    ? 'border-[#0F4C3A] bg-[#F1F5F3]/60'
-                    : 'border-[#E5E7EB] bg-[#FAF9F6]'
+                    ? 'border-[#1D4ED8] bg-[#EFF6FF]/60'
+                    : 'border-[#E2E8F0] bg-[#F8FAFC]'
                 }`}
               >
                 <div className="flex items-start justify-between gap-2">
                   <div>
-                    <p className="font-bold text-[#111827]">
+                    <p className="font-bold text-[#0F172A]">
                       {entry.seller.childName}{' '}
                       {isOwn && (
-                        <span className="ml-1 rounded-full bg-[#0F4C3A] px-2 py-0.5 text-[11px] font-semibold text-white">
+                        <span className="ml-1 rounded-full bg-[#1D4ED8] px-2 py-0.5 text-[11px] font-semibold text-white">
                           Deg
                         </span>
                       )}
                     </p>
-                    <p className="text-xs text-[#4B5563]">{entry.seller.name}</p>
+                    <p className="text-xs text-[#475569]">{entry.seller.name}</p>
                   </div>
-                  <p className="text-base font-bold text-[#0F4C3A]">
+                  <p className="text-base font-bold text-[#15803D]">
                     {formatNok(entry.totalProfit)}
                   </p>
                 </div>
-                <div className="mt-3 flex items-center justify-between text-xs text-[#374151]">
+                <div className="mt-3 flex items-center justify-between text-xs text-[#334155]">
                   <span>{entry.totalPacks} pakker solgt</span>
                   <span>{entry.shareOfTeamProfitPercent} % av laget</span>
                 </div>
                 <div className="mt-3">
                   <Link
                     href={`/selger/${entry.seller.sellerSlug}`}
-                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border border-[#0F4C3A]/30 bg-white px-3 py-2 text-xs font-semibold text-[#0F4C3A]"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 rounded-xl border border-[#1D4ED8]/30 bg-white px-3 py-2 text-xs font-semibold text-[#1D4ED8]"
                   >
                     <span>Åpne salgsside</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1211,7 +1211,7 @@ export function PortalClient({
         <div className="mt-5 hidden overflow-x-auto md:block">
           <table className="w-full border-collapse text-left text-sm">
             <thead>
-              <tr className="border-b border-[#E5E7EB] text-xs font-semibold uppercase tracking-wide text-[#4B5563]">
+              <tr className="border-b border-[#E2E8F0] text-xs font-semibold uppercase tracking-wide text-[#475569]">
                 <th className="py-3 pr-4">Deltaker</th>
                 <th className="py-3 px-4">Foresatt / kontakt</th>
                 <th className="py-3 px-4 text-right">Pakker</th>
@@ -1220,38 +1220,38 @@ export function PortalClient({
                 <th className="py-3 pl-4 text-right">Unik salgsside</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#E5E7EB]">
+            <tbody className="divide-y divide-[#E2E8F0]">
               {dashboard.sellers.map((entry) => {
                 const isOwn = entry.seller.id === user.id;
                 return (
                   <tr
                     key={entry.seller.id}
-                    className={isOwn ? 'bg-[#F1F5F3]/70' : 'hover:bg-[#FAF9F6]'}
+                    className={isOwn ? 'bg-[#EFF6FF]/70' : 'hover:bg-[#F8FAFC]'}
                   >
-                    <td className="py-3.5 pr-4 font-semibold text-[#111827]">
+                    <td className="py-3.5 pr-4 font-semibold text-[#0F172A]">
                       <span>{entry.seller.childName}</span>
                       {isOwn && (
-                        <span className="ml-2 rounded-full bg-[#0F4C3A] px-2 py-0.5 text-[11px] font-semibold text-white">
+                        <span className="ml-2 rounded-full bg-[#1D4ED8] px-2 py-0.5 text-[11px] font-semibold text-white">
                           Ditt barn
                         </span>
                       )}
                     </td>
-                    <td className="py-3.5 px-4 text-[#4B5563]">
+                    <td className="py-3.5 px-4 text-[#475569]">
                       {entry.seller.name}
                     </td>
-                    <td className="py-3.5 px-4 text-right font-medium text-[#111827]">
+                    <td className="py-3.5 px-4 text-right font-medium text-[#0F172A]">
                       {entry.totalPacks} stk
                     </td>
-                    <td className="py-3.5 px-4 text-right font-bold text-[#0F4C3A]">
+                    <td className="py-3.5 px-4 text-right font-bold text-[#15803D]">
                       {formatNok(entry.totalProfit)}
                     </td>
-                    <td className="py-3.5 px-4 text-right text-[#374151]">
+                    <td className="py-3.5 px-4 text-right text-[#334155]">
                       {entry.shareOfTeamProfitPercent} %
                     </td>
                     <td className="py-3.5 pl-4 text-right">
                       <Link
                         href={`/selger/${entry.seller.sellerSlug}`}
-                        className="inline-flex min-h-[36px] items-center gap-1 rounded-lg border border-[#0F4C3A]/25 bg-white px-3 py-1.5 text-xs font-semibold text-[#0F4C3A] hover:bg-[#F1F5F3]"
+                        className="inline-flex min-h-[36px] items-center gap-1 rounded-lg border border-[#1D4ED8]/25 bg-white px-3 py-1.5 text-xs font-semibold text-[#1D4ED8] hover:bg-[#EFF6FF]"
                       >
                         <span>/selger/{entry.seller.sellerSlug}</span>
                         <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1268,24 +1268,24 @@ export function PortalClient({
       {/* Innkomne bestillinger */}
       <section
         aria-labelledby="orders-list-heading"
-        className="rounded-2xl border border-[#E5E7EB] bg-white p-6 shadow-xs"
+        className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs"
       >
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-2.5">
             <ClipboardList
-              className="h-5 w-5 text-[#0F4C3A]"
+              className="h-5 w-5 text-[#1D4ED8]"
               aria-hidden="true"
             />
             <div>
               <h2
                 id="orders-list-heading"
-                className="text-xl font-bold text-[#111827]"
+                className="text-xl font-bold text-[#0F172A]"
               >
                 {user.role === 'LEADER' && orderTab === 'team'
                   ? 'Alle lagets bestillinger'
                   : 'Dine innkomne bestillinger'}
               </h2>
-              <p className="text-xs text-[#4B5563]">
+              <p className="text-xs text-[#475569]">
                 Viser både nettbestillinger via salgsside og registrerte
                 dørsalg.
               </p>
@@ -1299,8 +1299,8 @@ export function PortalClient({
                 onClick={() => setOrderTab('mine')}
                 className={`min-h-[44px] rounded-xl px-4 py-2 text-xs font-semibold transition-colors cursor-pointer ${
                   orderTab === 'mine'
-                    ? 'bg-[#0F4C3A] text-white'
-                    : 'border border-[#E5E7EB] bg-white text-[#374151] hover:bg-[#F1F5F3]'
+                    ? 'bg-[#1D4ED8] text-white'
+                    : 'border border-[#E2E8F0] bg-white text-[#334155] hover:bg-[#EFF6FF]'
                 }`}
               >
                 Dine ({myOrders.length})
@@ -1310,8 +1310,8 @@ export function PortalClient({
                 onClick={() => setOrderTab('team')}
                 className={`min-h-[44px] rounded-xl px-4 py-2 text-xs font-semibold transition-colors cursor-pointer ${
                   orderTab === 'team'
-                    ? 'bg-[#0F4C3A] text-white'
-                    : 'border border-[#E5E7EB] bg-white text-[#374151] hover:bg-[#F1F5F3]'
+                    ? 'bg-[#1D4ED8] text-white'
+                    : 'border border-[#E2E8F0] bg-white text-[#334155] hover:bg-[#EFF6FF]'
                 }`}
               >
                 Hele laget ({teamOrders.length})
@@ -1321,7 +1321,7 @@ export function PortalClient({
         </div>
 
         {displayedOrders.length === 0 ? (
-          <div className="mt-5 rounded-xl border border-dashed border-[#D1DDD8] bg-[#FAF9F6] p-6 text-center text-sm text-[#4B5563]">
+          <div className="mt-5 rounded-xl border border-dashed border-[#BFDBFE] bg-[#F8FAFC] p-6 text-center text-sm text-[#475569]">
             Ingen bestillinger registrert ennå. Del salgssiden din eller legg
             inn et manuelt salg ovenfor.
           </div>
@@ -1332,19 +1332,19 @@ export function PortalClient({
               return (
                 <article
                   key={order.id}
-                  className="rounded-xl border border-[#E5E7EB] bg-[#FAF9F6] p-4"
+                  className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4"
                 >
                   <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="text-base font-bold text-[#111827]">
+                        <h3 className="text-base font-bold text-[#0F172A]">
                           {order.buyerName}
                         </h3>
                         <span
                           className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${
                             order.source === 'WEB_LINK'
-                              ? 'bg-[#F1F5F3] text-[#0F4C3A]'
-                              : 'bg-[#FEF3C7] text-[#92400E]'
+                              ? 'bg-[#EFF6FF] text-[#1D4ED8]'
+                              : 'border border-[#FDBA74] bg-[#FFF7ED] text-[#9A3412]'
                           }`}
                         >
                           {order.source === 'WEB_LINK'
@@ -1354,12 +1354,12 @@ export function PortalClient({
                         {user.role === 'LEADER' &&
                           orderTab === 'team' &&
                           sellerInfo && (
-                            <span className="text-xs font-medium text-[#4B5563]">
+                            <span className="text-xs font-medium text-[#475569]">
                               via {sellerInfo.childName}
                             </span>
                           )}
                       </div>
-                      <p className="mt-1 text-xs text-[#4B5563]">
+                      <p className="mt-1 text-xs text-[#475569]">
                         {formatNorwegianDate(order.createdAt)}
                         {order.buyerPhone ? ` · Tlf: ${order.buyerPhone}` : ''}
                         {order.deliveryNote ? ` · «${order.deliveryNote}»` : ''}
@@ -1367,10 +1367,10 @@ export function PortalClient({
                     </div>
 
                     <div className="text-left sm:text-right">
-                      <p className="text-base font-bold text-[#0F4C3A]">
+                      <p className="text-base font-bold text-[#15803D]">
                         +{formatNok(order.totalProfit)} til laget
                       </p>
-                      <p className="text-xs text-[#4B5563]">
+                      <p className="text-xs text-[#475569]">
                         Ordreverdi: {formatNok(order.totalRetail)}
                       </p>
                     </div>
@@ -1380,7 +1380,7 @@ export function PortalClient({
                     {order.items.map((item, idx) => (
                       <li
                         key={`${order.id}-${item.productId}-${idx}`}
-                        className="rounded-lg border border-[#E5E7EB] bg-white px-2.5 py-1 text-xs font-medium text-[#374151]"
+                        className="rounded-lg border border-[#E2E8F0] bg-white px-2.5 py-1 text-xs font-medium text-[#334155]"
                       >
                         {item.quantity} × {item.productName ?? item.productId}
                       </li>

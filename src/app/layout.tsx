@@ -53,10 +53,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="nb" className={`${plusJakarta.variable} ${inter.variable}`}>
-      <body className="flex min-h-screen flex-col bg-[#FAF9F6] text-[#111827] antialiased selection:bg-[#0F4C3A]/15 selection:text-[#0F4C3A]">
+      <body className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-[#1D4ED8]/15 selection:text-[#1D4ED8]">
         <a
           href="#hovedinnhold"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-[#0F4C3A] focus:px-4 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-[#1D4ED8] focus:px-4 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg"
         >
           Hopp til hovedinnhold
         </a>

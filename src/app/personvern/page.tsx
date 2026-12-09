@@ -10,24 +10,24 @@ export const metadata: Metadata = {
 
 export default function PersonvernPage() {
   return (
-    <main id="hovedinnhold" className="bg-[#FAF9F6] py-12 sm:py-16">
+    <main id="hovedinnhold" className="bg-[#F8FAFC] py-12 sm:py-16">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-3xl border border-[#E5E7EB] bg-white p-6 shadow-sm sm:p-10">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#D1DDD8] bg-[#F1F5F3] px-3.5 py-1.5 text-xs font-bold text-[#0F4C3A]">
+        <div className="rounded-3xl border border-[#E2E8F0] bg-white p-6 shadow-sm sm:p-10">
+          <div className="inline-flex items-center gap-2 rounded-full border border-[#BFDBFE] bg-[#EFF6FF] px-3.5 py-1.5 text-xs font-bold text-[#1D4ED8]">
             <ShieldCheck className="h-4 w-4" aria-hidden="true" />
             <span>GDPR og personopplysningsloven</span>
           </div>
 
-          <h1 className="mt-4 font-[family-name:var(--font-plus-jakarta)] text-3xl font-extrabold tracking-tight text-[#111827] sm:text-4xl">
+          <h1 className="mt-4 font-[family-name:var(--font-plus-jakarta)] text-3xl font-extrabold tracking-tight text-[#0F172A] sm:text-4xl">
             Personvernerklæring for DugnadPluss
           </h1>
-          <p className="mt-3 text-sm text-[#4B5563]">
+          <p className="mt-3 text-sm text-[#475569]">
             Sist oppdatert: 2026 · Gjelder bruk av dugnadstjenesten DugnadPluss.
           </p>
 
-          <div className="mt-8 space-y-8 text-base leading-relaxed text-[#374151]">
+          <div className="mt-8 space-y-8 text-base leading-relaxed text-[#334155]">
             <section className="space-y-2.5">
-              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#111827]">
+              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#0F172A]">
                 1. Behandlingsansvarlig og kontakt
               </h2>
               <p>
@@ -37,7 +37,7 @@ export default function PersonvernPage() {
                 kontakte oss på{' '}
                 <a
                   href="mailto:hei@dugnadpluss.no"
-                  className="font-semibold text-[#0F4C3A] underline"
+                  className="font-semibold text-[#1D4ED8] underline"
                 >
                   hei@dugnadpluss.no
                 </a>
@@ -46,12 +46,12 @@ export default function PersonvernPage() {
             </section>
 
             <section className="space-y-3">
-              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#111827]">
+              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#0F172A]">
                 2. Hvilke opplysninger vi behandler og hvorfor
               </h2>
               <ul className="list-disc space-y-2.5 pl-5">
                 <li>
-                  <strong className="text-[#111827]">
+                  <strong className="text-[#0F172A]">
                     Oppstartsforespørsler (/kom-i-gang):
                   </strong>{' '}
                   Når en lagleder eller foreldrekontakt melder interesse for dugnad,
@@ -60,7 +60,7 @@ export default function PersonvernPage() {
                   opprette og følge opp dugnadsavtalen (GDPR artikkel 6 nr. 1 bokstav b).
                 </li>
                 <li>
-                  <strong className="text-[#111827]">
+                  <strong className="text-[#0F172A]">
                     Bestillinger via barnas salgssider (/selger/[slug]) og dørsalg:
                   </strong>{' '}
                   Når støttespillere bestiller varer via en salgsside (eller foreldre
@@ -71,7 +71,7 @@ export default function PersonvernPage() {
                   artikkel 6 nr. 1 bokstav b og f).
                 </li>
                 <li>
-                  <strong className="text-[#111827]">
+                  <strong className="text-[#0F172A]">
                     Innlogging og lagportal (/min-side):
                   </strong>{' '}
                   For lagledere og foreldre/deltakere med konto behandles navn, barnets
@@ -83,16 +83,16 @@ export default function PersonvernPage() {
             </section>
 
             <section className="space-y-2.5">
-              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#111827]">
+              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#0F172A]">
                 3. Informasjonskapsler (cookies) og sporing
               </h2>
               <p>
                 DugnadPluss bruker <strong>kun én teknisk nødvendig</strong>{' '}
-                informasjonskapsel (<code className="rounded bg-[#F1F5F3] px-1.5 py-0.5 text-sm text-[#0F4C3A]">dugnadpluss_session</code>
+                informasjonskapsel (<code className="rounded bg-[#EFF6FF] px-1.5 py-0.5 text-sm text-[#1D4ED8]">dugnadpluss_session</code>
                 ) når du logger inn på Min side. Denne er merket med{' '}
-                <code className="rounded bg-[#F1F5F3] px-1.5 py-0.5 text-sm text-[#0F4C3A]">HttpOnly</code>{' '}
+                <code className="rounded bg-[#EFF6FF] px-1.5 py-0.5 text-sm text-[#1D4ED8]">HttpOnly</code>{' '}
                 og{' '}
-                <code className="rounded bg-[#F1F5F3] px-1.5 py-0.5 text-sm text-[#0F4C3A]">SameSite=Lax</code>{' '}
+                <code className="rounded bg-[#EFF6FF] px-1.5 py-0.5 text-sm text-[#1D4ED8]">SameSite=Lax</code>{' '}
                 for å beskytte innloggingen mot misbruk.
               </p>
               <p>
@@ -103,7 +103,7 @@ export default function PersonvernPage() {
             </section>
 
             <section className="space-y-2.5">
-              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#111827]">
+              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#0F172A]">
                 4. Tilgang, deling og lagringstid
               </h2>
               <p>
@@ -120,7 +120,7 @@ export default function PersonvernPage() {
             </section>
 
             <section className="space-y-2.5">
-              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#111827]">
+              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#0F172A]">
                 5. Dine rettigheter og klageadgang
               </h2>
               <p>
@@ -130,7 +130,7 @@ export default function PersonvernPage() {
                 dataportabilitet. Send henvendelse til{' '}
                 <a
                   href="mailto:hei@dugnadpluss.no"
-                  className="font-semibold text-[#0F4C3A] underline"
+                  className="font-semibold text-[#1D4ED8] underline"
                 >
                   hei@dugnadpluss.no
                 </a>
@@ -144,10 +144,10 @@ export default function PersonvernPage() {
             </section>
           </div>
 
-          <div className="mt-10 border-t border-[#E5E7EB] pt-6">
+          <div className="mt-10 border-t border-[#E2E8F0] pt-6">
             <Link
               href="/"
-              className="inline-flex min-h-[44px] items-center text-sm font-semibold text-[#0F4C3A] hover:underline"
+              className="inline-flex min-h-[44px] items-center text-sm font-semibold text-[#1D4ED8] hover:underline"
             >
               ← Tilbake til forsiden
             </Link>

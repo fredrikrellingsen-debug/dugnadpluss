@@ -108,28 +108,28 @@ export function LeadForm() {
     return (
       <div
         role="status"
-        className="rounded-3xl border border-[#D1DDD8] bg-white p-6 shadow-sm sm:p-8"
+        className="rounded-3xl border border-[#BFDBFE] bg-white p-6 shadow-sm sm:p-8"
       >
-        <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F1F5F3] text-[#0F4C3A]">
+        <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#EFF6FF] text-[#1D4ED8]">
           <CheckCircle2 className="h-7 w-7" aria-hidden="true" />
         </div>
-        <h2 className="mt-4 font-[family-name:var(--font-plus-jakarta)] text-2xl font-extrabold text-[#111827]">
+        <h2 className="mt-4 font-[family-name:var(--font-plus-jakarta)] text-2xl font-extrabold text-[#0F172A]">
           Takk! Vi har mottatt forespørselen for {submittedLead.teamName}
         </h2>
-        <p className="mt-2 text-base leading-relaxed text-[#374151]">
+        <p className="mt-2 text-base leading-relaxed text-[#334155]">
           Vi gjør klar lagprofilen og sender oppstartsdetaljer til{' '}
-          <span className="font-semibold text-[#111827]">{submittedLead.email}</span>.
+          <span className="font-semibold text-[#0F172A]">{submittedLead.email}</span>.
           Kontaktperson: {submittedLead.contactName}.
         </p>
 
-        <dl className="mt-6 grid grid-cols-1 gap-3 rounded-2xl border border-[#E5E7EB] bg-[#FAF9F6] p-4 text-sm sm:grid-cols-2">
+        <dl className="mt-6 grid grid-cols-1 gap-3 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-sm sm:grid-cols-2">
           <div>
-            <dt className="text-[#4B5563]">Antall deltakere</dt>
-            <dd className="font-bold text-[#111827]">{submittedLead.memberCount} stk</dd>
+            <dt className="text-[#475569]">Antall deltakere</dt>
+            <dd className="font-bold text-[#0F172A]">{submittedLead.memberCount} stk</dd>
           </div>
           <div>
-            <dt className="text-[#4B5563]">Ønsket sparemål</dt>
-            <dd className="font-bold text-[#0F4C3A]">
+            <dt className="text-[#475569]">Ønsket sparemål</dt>
+            <dd className="font-bold text-[#15803D]">
               {formatNok(submittedLead.goalAmount)}
             </dd>
           </div>
@@ -138,7 +138,7 @@ export function LeadForm() {
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
           <Link
             href="/min-side"
-            className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#0F4C3A] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#0A382A]"
+            className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#1D4ED8] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#1E40AF]"
           >
             <span>Test lagportalen på Min side</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -153,7 +153,7 @@ export function LeadForm() {
               setPhone('');
               setMessage('');
             }}
-            className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[#E5E7EB] bg-white px-5 py-3 text-sm font-semibold text-[#111827] transition-colors hover:bg-[#F1F5F3]"
+            className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[#E2E8F0] bg-white px-5 py-3 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#EFF6FF]"
           >
             Send ny forespørsel
           </button>
@@ -166,12 +166,12 @@ export function LeadForm() {
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="rounded-3xl border border-[#E5E7EB] bg-white p-6 shadow-sm sm:p-8"
+      className="rounded-3xl border border-[#E2E8F0] bg-white p-6 shadow-sm sm:p-8"
     >
-      <h2 className="font-[family-name:var(--font-plus-jakarta)] text-2xl font-bold text-[#111827]">
+      <h2 className="font-[family-name:var(--font-plus-jakarta)] text-2xl font-bold text-[#0F172A]">
         Registrer ditt lag eller din klasse
       </h2>
-      <p className="mt-1.5 text-sm text-[#4B5563]">
+      <p className="mt-1.5 text-sm text-[#475569]">
         Uforpliktende oppstart — ingen forskuddsbetaling. Vi setter opp egen lagside og
         unike salgssider for hvert enkelt barn.
       </p>
@@ -203,7 +203,7 @@ export function LeadForm() {
         <div className="sm:col-span-2">
           <label
             htmlFor="lead-team-name"
-            className="block text-sm font-semibold text-[#111827]"
+            className="block text-sm font-semibold text-[#0F172A]"
           >
             Lag, skoleklasse eller forening *
           </label>
@@ -215,14 +215,14 @@ export function LeadForm() {
             placeholder="F.eks. Kolbotn J2012 Håndball eller 10B Nordseter"
             value={teamName}
             onChange={(e) => setTeamName(e.target.value)}
-            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#D1D5DB] bg-white px-3.5 py-2.5 text-sm text-[#111827] placeholder:text-[#6B7280] focus:border-[#0F4C3A] focus:outline-none"
+            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] placeholder:text-[#64748B] focus:border-[#1D4ED8] focus:outline-none"
           />
         </div>
 
         <div>
           <label
             htmlFor="lead-contact-name"
-            className="block text-sm font-semibold text-[#111827]"
+            className="block text-sm font-semibold text-[#0F172A]"
           >
             Kontaktperson *
           </label>
@@ -234,14 +234,14 @@ export function LeadForm() {
             placeholder="Fornavn og etternavn"
             value={contactName}
             onChange={(e) => setContactName(e.target.value)}
-            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#D1D5DB] bg-white px-3.5 py-2.5 text-sm text-[#111827] placeholder:text-[#6B7280] focus:border-[#0F4C3A] focus:outline-none"
+            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] placeholder:text-[#64748B] focus:border-[#1D4ED8] focus:outline-none"
           />
         </div>
 
         <div>
           <label
             htmlFor="lead-phone"
-            className="block text-sm font-semibold text-[#111827]"
+            className="block text-sm font-semibold text-[#0F172A]"
           >
             Telefonnummer *
           </label>
@@ -253,14 +253,14 @@ export function LeadForm() {
             placeholder="+47 900 00 000"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#D1D5DB] bg-white px-3.5 py-2.5 text-sm text-[#111827] placeholder:text-[#6B7280] focus:border-[#0F4C3A] focus:outline-none"
+            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] placeholder:text-[#64748B] focus:border-[#1D4ED8] focus:outline-none"
           />
         </div>
 
         <div className="sm:col-span-2">
           <label
             htmlFor="lead-email"
-            className="block text-sm font-semibold text-[#111827]"
+            className="block text-sm font-semibold text-[#0F172A]"
           >
             E-postadresse *
           </label>
@@ -272,14 +272,14 @@ export function LeadForm() {
             placeholder="navn@eksempel.no"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#D1D5DB] bg-white px-3.5 py-2.5 text-sm text-[#111827] placeholder:text-[#6B7280] focus:border-[#0F4C3A] focus:outline-none"
+            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] placeholder:text-[#64748B] focus:border-[#1D4ED8] focus:outline-none"
           />
         </div>
 
         <div>
           <label
             htmlFor="lead-member-count"
-            className="block text-sm font-semibold text-[#111827]"
+            className="block text-sm font-semibold text-[#0F172A]"
           >
             Antall barn / deltakere *
           </label>
@@ -292,14 +292,14 @@ export function LeadForm() {
             required
             value={memberCount}
             onChange={(e) => setMemberCount(e.target.value)}
-            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#D1D5DB] bg-white px-3.5 py-2.5 text-sm text-[#111827] focus:border-[#0F4C3A] focus:outline-none"
+            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] focus:border-[#1D4ED8] focus:outline-none"
           />
         </div>
 
         <div>
           <label
             htmlFor="lead-goal-amount"
-            className="block text-sm font-semibold text-[#111827]"
+            className="block text-sm font-semibold text-[#0F172A]"
           >
             Ønsket sparemål (kr) *
           </label>
@@ -313,14 +313,14 @@ export function LeadForm() {
             required
             value={goalAmount}
             onChange={(e) => setGoalAmount(e.target.value)}
-            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#D1D5DB] bg-white px-3.5 py-2.5 text-sm text-[#111827] focus:border-[#0F4C3A] focus:outline-none"
+            className="mt-1.5 min-h-[44px] w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] focus:border-[#1D4ED8] focus:outline-none"
           />
         </div>
 
         <div className="sm:col-span-2">
           <label
             htmlFor="lead-message"
-            className="block text-sm font-semibold text-[#111827]"
+            className="block text-sm font-semibold text-[#0F172A]"
           >
             Melding eller ønskede produkter (valgfritt)
           </label>
@@ -332,7 +332,7 @@ export function LeadForm() {
             placeholder="Fortell gjerne når dere ønsker å starte, eller om dere har spørsmål om produktene."
             value={message}
             onChange={(e) => setMessage(e.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-[#D1D5DB] bg-white px-3.5 py-2.5 text-sm text-[#111827] placeholder:text-[#6B7280] focus:border-[#0F4C3A] focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm text-[#0F172A] placeholder:text-[#64748B] focus:border-[#1D4ED8] focus:outline-none"
           />
         </div>
       </div>
@@ -341,7 +341,7 @@ export function LeadForm() {
         <button
           type="submit"
           disabled={isSubmitting}
-          className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#0F4C3A] px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-[#0A382A] disabled:cursor-not-allowed disabled:opacity-60"
+          className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[#EA580C] px-6 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-[#C2410C] disabled:cursor-not-allowed disabled:opacity-60"
         >
           {isSubmitting ? (
             <>
@@ -356,11 +356,11 @@ export function LeadForm() {
           )}
         </button>
 
-        <p className="flex items-center justify-center gap-1.5 text-xs text-[#4B5563]">
-          <ShieldCheck className="h-4 w-4 shrink-0 text-[#0F4C3A]" aria-hidden="true" />
+        <p className="flex items-center justify-center gap-1.5 text-xs text-[#475569]">
+          <ShieldCheck className="h-4 w-4 shrink-0 text-[#1D4ED8]" aria-hidden="true" />
           <span>
             Ved innsending behandles kontaktdata kun for å følge opp dugnaden. Les vår{' '}
-            <Link href="/personvern" className="font-semibold text-[#0F4C3A] underline">
+            <Link href="/personvern" className="font-semibold text-[#1D4ED8] underline">
               personvernerklæring
             </Link>
             .

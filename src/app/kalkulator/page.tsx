@@ -17,16 +17,16 @@ export default function KalkulatorPage() {
 
   return (
     <main id="hovedinnhold">
-      <section className="border-b border-[#E5E7EB] bg-[#FAF9F6] py-12 sm:py-16">
+      <section className="border-b border-[#E2E8F0] bg-[#F8FAFC] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-sm font-bold tracking-wide text-[#0F4C3A] uppercase">
+            <p className="text-sm font-bold tracking-wide text-[#1D4ED8] uppercase">
               Kalkulator uten skjulte gebyrer
             </p>
-            <h1 className="mt-2 font-[family-name:var(--font-plus-jakarta)] text-3xl font-extrabold tracking-tight text-[#111827] sm:text-4xl">
+            <h1 className="mt-2 font-[family-name:var(--font-plus-jakarta)] text-3xl font-extrabold tracking-tight text-[#0F172A] sm:text-4xl">
               Beregn hvor mye dere kan tjene på dugnaden
             </h1>
-            <p className="mt-3 text-base leading-relaxed text-[#374151] sm:text-lg">
+            <p className="mt-3 text-base leading-relaxed text-[#334155] sm:text-lg">
               Test ulike produkter, antall deltakere og salgsmål. Med 0 kr i forskudd
               bestiller dere kun det som faktisk er solgt.
             </p>
@@ -42,10 +42,10 @@ export default function KalkulatorPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-2xl font-extrabold text-[#111827]">
+              <h2 className="font-[family-name:var(--font-plus-jakarta)] text-2xl font-extrabold text-[#0F172A]">
                 Eksempel på inntjening per produkt
               </h2>
-              <p className="mt-1 text-sm text-[#4B5563]">
+              <p className="mt-1 text-sm text-[#475569]">
                 Tallene under viser fortjeneste per pakke og total fortjeneste dersom{' '}
                 {sampleParticipants} barn selger {samplePacksEach} pakker hver (
                 {sampleTotalPacks} pakker totalt).
@@ -53,7 +53,7 @@ export default function KalkulatorPage() {
             </div>
             <Link
               href="/produkter"
-              className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-[#0F4C3A] hover:underline"
+              className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-[#1D4ED8] hover:underline"
             >
               <span>Se detaljer for hvert produkt</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -66,28 +66,28 @@ export default function KalkulatorPage() {
               return (
                 <div
                   key={product.id}
-                  className="flex flex-col justify-between rounded-2xl border border-[#E5E7EB] bg-[#FAF9F6] p-5"
+                  className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5"
                 >
                   <div>
-                    <span className="text-xs font-bold text-[#92400E]">
+                    <span className="text-xs font-bold text-[#9A3412]">
                       {product.category}
                     </span>
-                    <h3 className="mt-1 font-[family-name:var(--font-plus-jakarta)] text-base font-bold text-[#111827]">
+                    <h3 className="mt-1 font-[family-name:var(--font-plus-jakarta)] text-base font-bold text-[#0F172A]">
                       {product.name}
                     </h3>
-                    <p className="text-xs text-[#4B5563]">{product.packSize}</p>
+                    <p className="text-xs text-[#475569]">{product.packSize}</p>
                   </div>
 
-                  <div className="mt-4 space-y-1.5 border-t border-[#E5E7EB] pt-3 text-sm">
+                  <div className="mt-4 space-y-1.5 border-t border-[#E2E8F0] pt-3 text-sm">
                     <div className="flex justify-between">
-                      <span className="text-[#4B5563]">Fortjeneste / pk</span>
-                      <span className="font-bold text-[#0F4C3A]">
+                      <span className="text-[#475569]">Fortjeneste / pk</span>
+                      <span className="font-bold text-[#15803D]">
                         +{formatNok(product.profitPerUnit)}
                       </span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-[#4B5563]">Ved 200 pk totalt</span>
-                      <span className="font-extrabold text-[#111827]">
+                      <span className="text-[#475569]">Ved 200 pk totalt</span>
+                      <span className="font-extrabold text-[#0F172A]">
                         {formatNok(exampleProfit)}
                       </span>
                     </div>

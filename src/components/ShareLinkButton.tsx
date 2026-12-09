@@ -79,8 +79,8 @@ export function ShareLinkButton({
         onClick={handleCopy}
         className={`inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl font-semibold transition-colors cursor-pointer ${
           copied
-            ? 'bg-[#0F4C3A] text-white'
-            : 'border border-[#0F4C3A]/25 bg-white text-[#0F4C3A] hover:bg-[#F1F5F3]'
+            ? 'bg-[#1D4ED8] text-white'
+            : 'border border-[#1D4ED8]/25 bg-white text-[#1D4ED8] hover:bg-[#EFF6FF]'
         } ${compact ? 'px-3.5 py-2 text-sm' : 'px-4 py-2.5 text-sm sm:text-base'}`}
       >
         {copied ? (
@@ -102,11 +102,11 @@ export function ShareLinkButton({
 
       <a
         href={smsHref}
-        className={`inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-[#D97706]/35 bg-[#FFFBEB] font-semibold text-[#92400E] transition-colors hover:bg-[#FEF3C7] ${
+        className={`inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-[#FDBA74] bg-[#FFF7ED] font-semibold text-[#9A3412] transition-colors hover:bg-[#FFEDD5] ${
           compact ? 'px-3.5 py-2 text-sm' : 'px-4 py-2.5 text-sm sm:text-base'
         }`}
       >
-        <MessageSquare className="h-4 w-4 shrink-0" aria-hidden="true" />
+        <MessageSquare className="h-4 w-4 shrink-0 text-[#EA580C]" aria-hidden="true" />
         <span>Del via SMS</span>
       </a>
 

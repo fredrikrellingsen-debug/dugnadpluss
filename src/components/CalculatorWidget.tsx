@@ -59,18 +59,18 @@ export function CalculatorWidget() {
   const profitPerChild = participants > 0 ? Math.round(totalProfit / participants) : 0;
 
   return (
-    <div className="rounded-3xl border border-[#D1DDD8] bg-white p-6 shadow-sm sm:p-8 lg:p-10">
+    <div className="rounded-3xl border border-[#BFDBFE] bg-white p-6 shadow-sm sm:p-8 lg:p-10">
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start">
         <div className="space-y-6 lg:col-span-7">
           <div className="flex items-start gap-3">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F1F5F3] text-[#0F4C3A]">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#EFF6FF] text-[#1D4ED8]">
               <Calculator className="h-5 w-5" aria-hidden="true" />
             </span>
             <div>
-              <h3 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#111827]">
+              <h3 className="font-[family-name:var(--font-plus-jakarta)] text-xl font-bold text-[#0F172A]">
                 Regn ut hva laget sitter igjen med
               </h3>
-              <p className="mt-1 text-sm text-[#4B5563]">
+              <p className="mt-1 text-sm text-[#475569]">
                 Velg produktmiks, antall barn eller deltakere og hvor mange pakker hver
                 deltaker selger i snitt.
               </p>
@@ -80,7 +80,7 @@ export function CalculatorWidget() {
           <div>
             <label
               htmlFor="calc-product"
-              className="block text-sm font-semibold text-[#111827]"
+              className="block text-sm font-semibold text-[#0F172A]"
             >
               Velg produkt eller miks
             </label>
@@ -88,7 +88,7 @@ export function CalculatorWidget() {
               id="calc-product"
               value={selectedId}
               onChange={(e) => setSelectedId(e.target.value)}
-              className="mt-2 min-h-[44px] w-full rounded-xl border border-[#D1D5DB] bg-white px-3.5 py-2.5 text-sm font-medium text-[#111827] shadow-xs focus:border-[#0F4C3A] focus:outline-none"
+              className="mt-2 min-h-[44px] w-full rounded-xl border border-[#CBD5E1] bg-white px-3.5 py-2.5 text-sm font-medium text-[#0F172A] shadow-xs focus:border-[#1D4ED8] focus:outline-none"
             >
               {options.map((opt) => (
                 <option key={opt.id} value={opt.id}>
@@ -96,16 +96,16 @@ export function CalculatorWidget() {
                 </option>
               ))}
             </select>
-            <p className="mt-2 text-xs text-[#4B5563]">{activeOption.packSummary}</p>
+            <p className="mt-2 text-xs text-[#475569]">{activeOption.packSummary}</p>
           </div>
 
-          <div className="rounded-2xl border border-[#E5E7EB] bg-[#FAF9F6] p-4 sm:p-5">
+          <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 sm:p-5">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <label
                 htmlFor="calc-participants-number"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-[#111827]"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#0F172A]"
               >
-                <Users className="h-4 w-4 text-[#0F4C3A]" aria-hidden="true" />
+                <Users className="h-4 w-4 text-[#1D4ED8]" aria-hidden="true" />
                 <span>Antall barn / deltakere</span>
               </label>
               <div className="flex items-center gap-2">
@@ -118,9 +118,9 @@ export function CalculatorWidget() {
                   onChange={(e) =>
                     setParticipants(clampInt(Number(e.target.value), 5, 100))
                   }
-                  className="min-h-[44px] w-20 rounded-lg border border-[#D1D5DB] bg-white px-2.5 py-1.5 text-center text-sm font-bold text-[#111827]"
+                  className="min-h-[44px] w-20 rounded-lg border border-[#CBD5E1] bg-white px-2.5 py-1.5 text-center text-sm font-bold text-[#0F172A]"
                 />
-                <span className="text-xs font-medium text-[#4B5563]">stk</span>
+                <span className="text-xs font-medium text-[#475569]">stk</span>
               </div>
             </div>
             <input
@@ -130,22 +130,22 @@ export function CalculatorWidget() {
               max={100}
               value={participants}
               onChange={(e) => setParticipants(clampInt(Number(e.target.value), 5, 100))}
-              className="mt-3 h-2 w-full cursor-pointer accent-[#0F4C3A]"
+              className="mt-3 h-2 w-full cursor-pointer accent-[#1D4ED8]"
             />
-            <div className="mt-1 flex justify-between text-xs text-[#4B5563]">
+            <div className="mt-1 flex justify-between text-xs text-[#475569]">
               <span>5 deltakere</span>
               <span>50 deltakere</span>
               <span>100 deltakere</span>
             </div>
           </div>
 
-          <div className="rounded-2xl border border-[#E5E7EB] bg-[#FAF9F6] p-4 sm:p-5">
+          <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 sm:p-5">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <label
                 htmlFor="calc-packs-number"
-                className="inline-flex items-center gap-2 text-sm font-semibold text-[#111827]"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#0F172A]"
               >
-                <Package className="h-4 w-4 text-[#0F4C3A]" aria-hidden="true" />
+                <Package className="h-4 w-4 text-[#1D4ED8]" aria-hidden="true" />
                 <span>Pakker per deltaker</span>
               </label>
               <div className="flex items-center gap-2">
@@ -158,9 +158,9 @@ export function CalculatorWidget() {
                   onChange={(e) =>
                     setPacksPerParticipant(clampInt(Number(e.target.value), 2, 25))
                   }
-                  className="min-h-[44px] w-20 rounded-lg border border-[#D1D5DB] bg-white px-2.5 py-1.5 text-center text-sm font-bold text-[#111827]"
+                  className="min-h-[44px] w-20 rounded-lg border border-[#CBD5E1] bg-white px-2.5 py-1.5 text-center text-sm font-bold text-[#0F172A]"
                 />
-                <span className="text-xs font-medium text-[#4B5563]">pakker</span>
+                <span className="text-xs font-medium text-[#475569]">pakker</span>
               </div>
             </div>
             <input
@@ -172,9 +172,9 @@ export function CalculatorWidget() {
               onChange={(e) =>
                 setPacksPerParticipant(clampInt(Number(e.target.value), 2, 25))
               }
-              className="mt-3 h-2 w-full cursor-pointer accent-[#0F4C3A]"
+              className="mt-3 h-2 w-full cursor-pointer accent-[#1D4ED8]"
             />
-            <div className="mt-1 flex justify-between text-xs text-[#4B5563]">
+            <div className="mt-1 flex justify-between text-xs text-[#475569]">
               <span>2 pakker</span>
               <span>12 pakker</span>
               <span>25 pakker</span>
@@ -182,39 +182,39 @@ export function CalculatorWidget() {
           </div>
         </div>
 
-        <div className="flex flex-col justify-between rounded-2xl border border-[#D1DDD8] bg-[#F1F5F3] p-6 sm:p-7 lg:col-span-5">
+        <div className="flex flex-col justify-between rounded-2xl border border-[#BFDBFE] bg-[#EFF6FF] p-6 sm:p-7 lg:col-span-5">
           <div>
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-bold text-[#0F4C3A] shadow-xs">
+            <div className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 text-xs font-bold text-[#1D4ED8] shadow-xs">
               <TrendingUp className="h-3.5 w-3.5" aria-hidden="true" />
               <span>Estimert resultat for laget</span>
             </div>
 
-            <p className="mt-4 text-sm font-semibold text-[#374151]">
+            <p className="mt-4 text-sm font-semibold text-[#334155]">
               Lagets netto fortjeneste
             </p>
-            <p className="mt-1 font-[family-name:var(--font-plus-jakarta)] text-4xl font-extrabold tracking-tight text-[#0F4C3A] sm:text-5xl">
+            <p className="mt-1 font-[family-name:var(--font-plus-jakarta)] text-4xl font-extrabold tracking-tight text-[#15803D] sm:text-5xl">
               {formatNok(totalProfit)}
             </p>
-            <p className="mt-2 text-sm text-[#374151]">
+            <p className="mt-2 text-sm text-[#334155]">
               Tilsvarende{' '}
-              <span className="font-bold text-[#111827]">
+              <span className="font-bold text-[#0F172A]">
                 {formatNok(profitPerChild)}
               </span>{' '}
               i fortjeneste per deltaker.
             </p>
 
-            <dl className="mt-6 space-y-3 rounded-xl border border-[#D1DDD8] bg-white p-4 text-sm">
+            <dl className="mt-6 space-y-3 rounded-xl border border-[#BFDBFE] bg-white p-4 text-sm">
               <div className="flex items-center justify-between gap-2">
-                <dt className="text-[#4B5563]">Antall pakker totalt</dt>
-                <dd className="font-bold text-[#111827]">{totalPacks} pakker</dd>
+                <dt className="text-[#475569]">Antall pakker totalt</dt>
+                <dd className="font-bold text-[#0F172A]">{totalPacks} pakker</dd>
               </div>
               <div className="flex items-center justify-between gap-2">
-                <dt className="text-[#4B5563]">Totalt salg (omsetning)</dt>
-                <dd className="font-bold text-[#111827]">{formatNok(totalSales)}</dd>
+                <dt className="text-[#475569]">Totalt salg (omsetning)</dt>
+                <dd className="font-bold text-[#0F172A]">{formatNok(totalSales)}</dd>
               </div>
               <div className="flex items-center justify-between gap-2">
-                <dt className="text-[#4B5563]">Innkjøpskostnad (betales etter salg)</dt>
-                <dd className="font-semibold text-[#374151]">{formatNok(totalCost)}</dd>
+                <dt className="text-[#475569]">Innkjøpskostnad (betales etter salg)</dt>
+                <dd className="font-semibold text-[#334155]">{formatNok(totalCost)}</dd>
               </div>
             </dl>
           </div>
@@ -222,12 +222,12 @@ export function CalculatorWidget() {
           <div className="mt-6 space-y-3">
             <Link
               href="/kom-i-gang"
-              className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-[#0F4C3A] px-5 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-[#0A382A]"
+              className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-[#EA580C] px-5 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-[#C2410C]"
             >
               <span>Start dugnad med dette målet</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
-            <p className="text-center text-xs text-[#4B5563]">
+            <p className="text-center text-xs text-[#475569]">
               0 kr i forskudd · 14 dagers betalingsfrist etter levering
             </p>
           </div>
